@@ -1,0 +1,1 @@
+[Definisjoner](https://sites.google.com/view/modellbaserte-vegprosjekter/definisjoner)
