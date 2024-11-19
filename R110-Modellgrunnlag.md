@@ -6,9 +6,9 @@ Bruk lenkene under for å finne maler og annen informasjon som det refereres til
 [Informasjon om prosjektet som utviklet R110 Modellgrunnlag og informasjonsmodeller](https://sites.google.com/view/modellbaserte-vegprosjekter/om-prosjektet)
 
 ## R110 Informasjonsmodeller
-### [Informasjon om informasjonsmodellering utført i VU53-prosjektet](https://sites.google.com/view/modellbaserte-vegprosjekter/resultater#h.vk1ru6em6yxv)
+### * [Informasjon om informasjonsmodellering utført i VU53-prosjektet](https://sites.google.com/view/modellbaserte-vegprosjekter/resultater#h.vk1ru6em6yxv)
 
-### [Oversikt over informasjonsmodeller utviklet til R110](https://sites.google.com/view/modellbaserte-vegprosjekter/resultater#h.w33637xjhheg)
+### * [Oversikt over informasjonsmodeller utviklet til R110](https://sites.google.com/view/modellbaserte-vegprosjekter/resultater#h.w33637xjhheg)
 
 ### [UML og XSD på github](https://github.com/Arkitektum/UML-modellering-VU053?tab=readme-ov-file#uml-modellering-vu053)
 * [Grunnlagsmodeller](https://arkitektum.github.io/UML-modellering-VU053/EARoot/EA2/EA1/EA1/EA349.htm)
