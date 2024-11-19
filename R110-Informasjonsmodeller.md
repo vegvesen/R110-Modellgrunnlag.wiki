@@ -1,5 +1,5 @@
 ## R110 Informasjonsmodeller
-### [Informasjonsmodellering utført i VU53-prosjektet](https://sites.google.com/view/modellbaserte-vegprosjekter/resultater#h.vk1ru6em6yxv)
+### [Informasjonsmodellering i VU53-prosjektet](https://sites.google.com/view/modellbaserte-vegprosjekter/resultater#h.vk1ru6em6yxv)
 
 ### [Oversikt over informasjonsmodeller utviklet til R110](https://sites.google.com/view/modellbaserte-vegprosjekter/resultater#h.w33637xjhheg)
 
