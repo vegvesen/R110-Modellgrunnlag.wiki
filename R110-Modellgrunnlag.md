@@ -2,6 +2,9 @@
 Github repository'et er under utvikling. 
 Bruk lenkene under for å finne maler og annen informasjon som det refereres til i R110 Modellgrunnlag. 
 
+## VU53 Modellbaserte vegprosjekter
+* [Informasjon om prosjektet som utviklet R110 Modellgrunnlag og informasjonsmodeller](https://sites.google.com/view/modellbaserte-vegprosjekter/om-prosjektet)
+
 ## R110 Informasjonsmodeller
 * [Informasjon om informasjonsmodellering utført i VU53-prosjektet](https://sites.google.com/view/modellbaserte-vegprosjekter/resultater#h.vk1ru6em6yxv)
 
