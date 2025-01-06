@@ -1,6 +1,6 @@
 # Under utvikling
 
-* [R110 Definisjoner](https://github.com/vegvesen/R110-Modellgrunnlag/wiki/R110-Definisjoner)
+* [R110 Definisjoner](https://htmlpreview.github.io/?https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/R110_Definisjoner/R110_Definisjoner.html)
 
 * [R110 Fagdomener](https://github.com/vegvesen/R110-Modellgrunnlag/wiki/R110-Fagdomener)
 
