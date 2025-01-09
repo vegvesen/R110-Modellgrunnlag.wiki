@@ -34,7 +34,7 @@
 
 *** 
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/R110_Maler-for-prosjektering/Tegningsbokstaver][Tegningsnavn- og bokstav]]
-- Info: Oversikt over tegningsnavn og - bokstav 
+- Info: Oversikt over tegningsnavn og - bokstav på .txt format
 
 
 ** R110 Regelverk
