@@ -41,7 +41,7 @@
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/R110_Regelverk][R110 Regelverk]]
 - Info: Oversikt over relevant regelverk på regneark-format. NB: Utdatert innhold og lenker, skal oppdateres. 
 
-* Vedlegg til V770 Modellgrunnlag
+* Vedlegg til V770 Modellgrunnlag 
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/V770_Vedlegg][[Vedlegg til V770 Modellgrunnlag]]
 - Info: Zip-fil med samtlige vedlegg som fulgte med 2015-versjonen av V770.
 
