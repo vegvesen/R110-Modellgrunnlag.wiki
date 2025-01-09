@@ -19,7 +19,7 @@
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/R110-Informasjonsmodeller][R110 Informasjonsmodeller]]
 - Info: Under utvikling
 
-** R110 Maler for prosjektering
+** Maler for prosjektering
 *** 
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/R110_Maler-for-prosjektering/Lagstruktur][Maler for lagstruktur]]
 - Info: Maler for et utvalg grunnlags- og fagmodeller på dxf og dwf format. 
@@ -37,7 +37,7 @@
 - Info: Oversikt over tegningsnavn og - bokstav på .txt format
 
 
-** R110 Regelverk
+** Regelverk
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/R110_Regelverk][R110 Regelverk]]
 - Info: Oversikt over relevant regelverk på regneark-format. NB: Utdatert innhold og lenker, skal oppdateres. 
 
