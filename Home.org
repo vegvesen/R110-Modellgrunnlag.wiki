@@ -4,45 +4,44 @@
 
 ** Begrepsforklaring
 - [[https://htmlpreview.github.io/?https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/R110_Definisjoner/R110_Definisjoner.html][R110 Begreper og forkortelser]] 
-- Info: Definisjoner av begreper og forkortelser fra R110 på html-format. 
- 
+- Info: Definisjoner av begreper og forkortelser fra R110 på html-format.  
  
 ** Fagdomener 
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/R110_Fagdomener][R110 Fagdomener]]
-- Info: Oversikt over fagdomener med forslag til ansvarsfordeling på regneark-format (.odt).
+- Info: Oversikt over fagdomener med forslag til ansvarsfordeling på regneark-format (.odt). 
  
  
 ** Grunnlagsdata
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/R110_Grunnlagsdata][R110 Grunnlagsdata]]
-- Info: Liste med grunnlagsdatasett som bør vurderes før prosjektering av grunnlagsmodeller.
+- Info: Liste med grunnlagsdatasett som bør vurderes før prosjektering av grunnlagsmodeller. 
 
 ** Informasjonsmodeller
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/R110-Informasjonsmodeller][R110 Informasjonsmodeller]]
-- Info: 
+- Info:  
 
 ** R110 Maler for prosjektering
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/R110_Maler-for-prosjektering/Lagstruktur][Maler for lagstruktur]]
-- Info: Maler for et utvalg grunnlags- og fagmodeller på dxf og dwf format.
+- Info: Maler for et utvalg grunnlags- og fagmodeller på dxf og dwf format. 
 
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/R110_Maler-for-prosjektering/Pennoppsett][Pennoppsett]]
-- Info: Pennoppsett til bruk ved plotting til PDF
+- Info: Pennoppsett til bruk ved plotting til PDF 
 
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/R110_Maler-for-prosjektering/Tittelfelt][Tittelfelt]]
-- Info: Tittelfelt på dxf og dwt format. 
+- Info: Tittelfelt på dxf og dwt format.  
 
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/R110_Maler-for-prosjektering/Tegningsbokstaver][Tegningsnavn- og bokstav]]
-- Info: Oversikt over tegningsnavn og - bokstav
+- Info: Oversikt over tegningsnavn og - bokstav 
 
 - [[][Tegningseksempler]]
-- Info: Kommer etter hvert
+- Info: Kommer etter hvert 
 
 ** R110 Regelverk
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/R110-Regelverk][R110 Regelverk]]
-- Info: 
+- Info:  
 
 * Vedlegg til V770 Modellgrunnlag
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/V770-Vedlegg][V770 Vedlegg]]
-- Info: 
+- Info:  
 
 * VU53 Modellbaserte vegprosjekter
-- [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/VU53-Modellbaserte-vegprosjekter][VU53 Modellbaserte vegprosjekter]]
+- [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/VU53-Modellbaserte-vegprosjekter][VU53 Modellbaserte vegprosjekter]] 
