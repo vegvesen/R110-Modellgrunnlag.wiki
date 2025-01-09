@@ -42,13 +42,8 @@
 - Info: Oversikt over relevant regelverk på regneark-format. NB: Utdatert innhold og lenker, skal oppdateres. 
 
 * Vedlegg til V770 Modellgrunnlag
-- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/V770_Vedlegg][[Vedlegg til V770 Modellgrunnlag]]  
+- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/V770_Vedlegg][[Vedlegg til V770 Modellgrunnlag]]
 - Info: Zip-fil med samtlige vedlegg som fulgte med 2015-versjonen av V770.
-
-* [Mal for katalogstruktur utviklet til V770](https://drive.google.com/file/d/1dzpsZDCCGnVauP3h6BOrp2oRk_GnQ33Z/view)
-
-- [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/V770-Vedlegg][V770 Vedlegg]]
-- Info:  
 
 * VU53 Modellbaserte vegprosjekter
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/VU53-Modellbaserte-vegprosjekter][VU53 Modellbaserte vegprosjekter]] 
