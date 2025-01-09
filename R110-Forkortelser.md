@@ -1,1 +1,0 @@
-[Forkortelser](https://sites.google.com/view/modellbaserte-vegprosjekter/forkortelser)
