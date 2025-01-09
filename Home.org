@@ -20,10 +20,10 @@
 - Info:  
 
 ** R110 Maler for prosjektering
-- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/R110_Maler-for-prosjektering/Lagstruktur][Maler for lagstruktur]]
+*** - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/R110_Maler-for-prosjektering/Lagstruktur][Maler for lagstruktur]]
 - Info: Maler for et utvalg grunnlags- og fagmodeller på dxf og dwf format. 
 
-- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/R110_Maler-for-prosjektering/Pennoppsett][Pennoppsett]]
+*** - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/R110_Maler-for-prosjektering/Pennoppsett][Pennoppsett]]
 - Info: Pennoppsett til bruk ved plotting til PDF 
 
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/R110_Maler-for-prosjektering/Tittelfelt][Tittelfelt]]
