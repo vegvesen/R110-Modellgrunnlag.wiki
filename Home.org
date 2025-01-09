@@ -36,8 +36,8 @@ Info: Oversikt over tegningsnavn og - bokstav
 Info: Kommer etter hvert 
 
 ** R110 Regelverk
-- [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/R110-Regelverk][R110 Regelverk]]
-- Info:  
+- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/R110_Regelverk][R110 Regelverk]]
+- Info: Oversikt over relevant regelverk på regneark-format. NB: Utdatert innhold og lenker, skal oppdateres. 
 
 * Vedlegg til V770 Modellgrunnlag
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/V770-Vedlegg][V770 Vedlegg]]
