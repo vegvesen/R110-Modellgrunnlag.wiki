@@ -116,7 +116,7 @@
 
 ** Objektkodeliste 
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/R110_Objektkodeliste][Objektkodeliste]]
-- Info: Liste over objekttyper som inngår grunnlags- og fagmodeller det er utarbeidet UML-modell for. Regneark-format. 
+- Info: Objekttyper som kan inngå i grunnlags- og fagmodeller. Foreløpig kun utarbeidet for modelltyper hvor det finnes UML-modell. Regneark-format (.odt). 
 
 ** Regelverk
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/R110_Regelverk][R110 Regelverk]]
