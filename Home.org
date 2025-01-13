@@ -16,8 +16,11 @@
 - Info: Liste med grunnlagsdatasett som bør vurderes før prosjektering av grunnlagsmodeller. 
 
 ** Informasjonsmodeller
-- [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/R110-Informasjonsmodeller][R110 Informasjonsmodeller]]
-- Info: Under utvikling
+- Under utvikling
+- Info: 
+ - [[https://sites.google.com/view/modellbaserte-vegprosjekter/resultater#h.vk1ru6em6yxv][Om informasjonsmodellering i VU53-prosjektet]]
+ - Klikk lenker i lista under for data.
+ - Passord for tilgang til Miro-skisser: VU532023
 
 |-----------------------+------------+--------------+---------------------------------+-----------------+-------------|
 | Grunnlagsmodeller     | UML (HTML) | GML-testdata | XSD                             | Objektkodeliste | Miro-skisse |
