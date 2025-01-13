@@ -8,7 +8,7 @@
  
 ** Fagdomener 
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/R110_Fagdomener][R110 Fagdomener]]
-- Info: Oversikt over fagdomener med forslag til ansvarsfordeling på regneark-format (.odt). 
+- Info: Oversikt over fagdomener med forslag til ansvarsfordeling for dokumentasjonstyper. På regneark-format (.odt). 
  
 ** Grunnlagsdata
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/R110_Grunnlagsdata][R110 Grunnlagsdata]]
