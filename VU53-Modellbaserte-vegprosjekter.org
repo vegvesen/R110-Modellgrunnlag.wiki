@@ -1,3 +1,4 @@
+(under arbeid)
 * Informasjon om prosjektet
 ** Formål
 Prosjektet videreutviklet modellbasert arbeidsmetode definert i håndbok [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071942][V770 Modellgrunnlag.]]
@@ -17,3 +18,22 @@ Se [[https://drive.google.com/file/d/1G8l3Yn_Z3Wvp_r82KKwTpY1wWKl8UOqQ/view?usp=
 Prosjektet inngår i en pakke med virksomhetsutviklingstiltak som har blitt prioritert av ledelsen i Statens vegvesen.
 Prosjeket ble startet i Vegdirektoratet i 2018 og ble flyttet til Utbyggingsavdelingen i 2019 etter at Statens vegvesen ble omorganisert.
 Prosjektet ble avsluttet i 2022.
+
+* Resultater
+** Håndbok R110 Modellgrunnlag
+Gjeldende versjon
+- Håndboken er publisert her: https://www.vegvesen.no/fag/publikasjoner/handboker/handboker-fullstendig-liste/
+Direktelenke til R110 Modellgrunnlag: https://www.vegvesen.no/globalassets/fag/handboker/hb-r110.pdf
+Informasjonsmodeller, maler og vedlegg til R110 Modellgrunnlag: https://github.com/vegvesen/R110-Modellgrunnlag/wiki 
+
+**Revisjon
+Planen er å revidere håndboken årlig. 
+Første revisjon ble publisert i november 2024. 
+Endringsforslag og innspill til håndboken, sendes: r110@vegvesen.no
+
+** Håndboken erstatter
+[[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071942][V770 Modellgrunnlag]]
+[[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071946][R700 Tegningsgrunnlag]]
+
+
+
