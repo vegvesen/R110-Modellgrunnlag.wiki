@@ -117,6 +117,3 @@
 ** Regelverk
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/R110_Regelverk][R110 Regelverk]]
 - Info: Oversikt over relevant regelverk på regneark-format. NB: Utdatert innhold og lenker, skal oppdateres. 
-
-* VU53 Modellbaserte vegprosjekter
-- [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/VU53-Modellbaserte-vegprosjekter][VU53 Modellbaserte vegprosjekter]] 
