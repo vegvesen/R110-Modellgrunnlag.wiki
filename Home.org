@@ -1,5 +1,6 @@
-* Om Github
-Github og Git brukes til distribusjon og versjonskontroll av maler og vedlegg til R110 Modellgrunnlag. 
+* Om Github og R110 Modellgrunnlag
+Git brukes til versjonskontroll av datafiler med maler og vedlegg til R110 Modellgrunnlag. 
+Github brukes til distribusjon av datafilene på internett.
 
 * Navigasjon
 Siden du leser nå, kalles "Wiki". Den fungerer som en vanlig web-side. 
