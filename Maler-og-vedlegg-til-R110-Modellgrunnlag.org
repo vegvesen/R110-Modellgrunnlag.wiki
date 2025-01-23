@@ -13,7 +13,7 @@
 ** Informasjonsmodeller
 - Under utvikling
 - Info: 
- - [[https://sites.google.com/view/modellbaserte-vegprosjekter/resultater#h.vk1ru6em6yxv][Om informasjonsmodellering i VU53-prosjektet]]
+ - [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/VU53-Modellbaserte-vegprosjekter#informasjonsmodellering][Om informasjonsmodellering i VU53-prosjektet]]
  - Klikk lenker i lista under for data.
  - Passord for tilgang til Miro-skisser: VU532023
 
