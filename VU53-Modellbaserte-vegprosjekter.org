@@ -47,7 +47,7 @@ Modelleringsspråket UML er benyttet for å lage informasjonsmodellene. UML-mode
 
 *** XSD-skjema
 UML-modellene er diagrammer som kan produseres og leses av mennesker. UML-diagrammene kan automatisk oversettes til XSD-skjema.  XSD-skjema har samme faglige innhold (objekttyper/egenskapskrav) som UML-modellene, og informasjonene er strukturert på en standardisert form og er maskintolkbar. XSD-skjema definerer regler for hvordan et datasett skal leveres. XSD-skjema kan blant annet brukes av programvareutviklere til å etablere eksport av prosjekterte modeller fra prosjekteringssystemer til åpent format, slik at de prosjekterte objektene får navn og egneskapsdata i henhold til XSD-skjema. XSD-skjema kan også brukes til å kontrollere og validere dataleveranser på åpne formater. 
-- Kartverket har utviklet en GML-validator som automatisk kontrollerer innholdet i GML-filer mot regler i XSD-skjema.
+- Kartverket har utviklet en [[https://validator.geonorge.no/][GML-validator]] som automatisk kontrollerer innholdet i GML-filer mot regler i XSD-skjema. 
 - Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for oversikt over XSD-skjema som ble produsert i VU53-prosjektet.
 
 *** GML som utvekslingsformat
@@ -64,7 +64,7 @@ I forvaltning av geografisk informasjon, er det tradisjonelt benyttet GIS-verkt�
 
 - Klikk [[https://ba-nettverket.no/forst-ute-med-gratis-gml-viewer][her]] for info om Sogelink sin GML-viewer som ble lansert i mai 2023.
 - Klikk [[https://www.focus.no/produkter/focus-gml-viewer][her]] for lenke til Sogelink sin GML-viewer.
-- Klikk [https://validator.geonorge.no/][her]] for Kartverkets GML-validator som kan kontrollere innhold i GML-filer mot XSD-skjema (maskinell kontroll).
+- Klikk [[https://validator.geonorge.no/][her]] for Kartverkets GML-validator som kan kontrollere innhold i GML-filer mot XSD-skjema (maskinell kontroll).
 
 *** Eksport av GML til åpent format fra programvare
 VU53 sitt informasjonsmodelleringsprosjekt bestod av 3 arbeidspakker. 
