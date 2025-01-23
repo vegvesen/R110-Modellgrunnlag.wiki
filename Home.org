@@ -12,7 +12,8 @@ Du kan navigere direkte i mappestrukturen istedenfor på Wiki-siden.
 * Nedlasting
 Du kan laste ned datafiler fra siden "<> Code" til din PC.
 
-[[/images/images/nedlasting.PNG[ALT TEXT]]
+[[/images/images/nedlasting.PNG[ALT TEXT]] 
+
 
 [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/Github_adm/Bilder/nedlasting.png]]
 
