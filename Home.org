@@ -12,14 +12,16 @@ Selve datafilene ligger på siden "<> Code" i en mappestruktur.
 Du kan navigere direkte i mappestrukturen istedenfor på Wiki-siden.
 
 * Nedlasting
-Du kan laste ned datafiler fra siden "<> Code" til din PC.
+Du kan laste ned datafiler fra siden "<> Code" til din PC. 
 Naviger til mappen med filen på siden "<> Code" eller i menyen "Pages" fra Wiki-siden.
 Klikk på filen. 
 
 Til høyre på bildet under, kommer det opp en knapperad. 
+
 [[https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/Github_adm/images/nedlasting.png]]
 
 Klikk knappen vist her for å laste ned filen: 
+ 
 [[https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/Github_adm/images/nedlasting2.png]]
 
 
