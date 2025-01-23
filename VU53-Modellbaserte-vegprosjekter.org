@@ -21,12 +21,11 @@ Prosjektet ble avsluttet i 2022.
 
 * Resultater
 ** Håndbok R110 Modellgrunnlag
-Gjeldende versjon
 - [[https://www.vegvesen.no/fag/publikasjoner/handboker/handboker-fullstendig-liste/][Håndboken er publisert på vegvesen.no]]
 - [[https://www.vegvesen.no/globalassets/fag/handboker/hb-r110.pdf][Direktelenke til R110 Modellgrunnlag]]
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki][Informasjonsmodeller, maler og vedlegg til R110 Modellgrunnlag]] 
 
-** Revisjon
+*** Revisjon av håndbok R110 Modellgrunnlag
 Planen er å revidere håndboken årlig. 
 Første revisjon ble publisert i november 2024. 
 Endringsforslag og innspill til håndboken sendes: r110@vegvesen.no
