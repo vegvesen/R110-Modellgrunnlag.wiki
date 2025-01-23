@@ -1,3 +1,5 @@
+(Under arbeid)
+
 * Om Github og R110 Modellgrunnlag
 Git brukes til versjonskontroll av datafiler med maler og vedlegg til R110 Modellgrunnlag. 
 Github brukes til distribusjon av datafilene på internett.
@@ -11,6 +13,7 @@ Du kan navigere direkte i mappestrukturen istedenfor på Wiki-siden.
 
 * Nedlasting
 Du kan laste ned datafiler fra siden "<> Code" til din PC.
+
 
 [[image:/Github_adm/images/nedlasting.png]] 
 
