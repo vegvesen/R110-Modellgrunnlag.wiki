@@ -4,7 +4,7 @@
 ** Formål
 Prosjektet videreutviklet modellbasert arbeidsmetode definert i håndbok [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071942][V770 Modellgrunnlag.]]
 
-Se [[https://drive.google.com/file/d/1G8l3Yn_Z3Wvp_r82KKwTpY1wWKl8UOqQ/view?usp=sharing][presentasjon]] om bakgrunn og formål med R110 Modellgrunnlag og modellbasert arbeidsmetode for mer informasjon.
+Se [[https://drive.google.com/file/d/1G8l3Yn_Z3Wvp_r82KKwTpY1wWKl8UOqQ/view?usp=sharing][presentasjon]] for mer informasjon om bakgrunn, formål og resultater.
 
 ** Omfang
 - Etablere en ny håndbok av typen [[https://www.vegvesen.no/fag/publikasjoner/handboker/om-handbokene][retningslinje]] med krav til dokumentasjonen som utarbeides i vegprosjekter. Erstatter V770 Modellgrunnlag og R700 Tegningsgrunnlag
