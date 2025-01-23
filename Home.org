@@ -1,4 +1,4 @@
-(Under arbeid)
+* *(Under arbeid)*
 
 * Om Github og R110 Modellgrunnlag
 [[https://no.wikipedia.org/wiki/Git][Git]] brukes til versjonskontroll av datafiler med maler og vedlegg tilhørende R110 Modellgrunnlag.  
