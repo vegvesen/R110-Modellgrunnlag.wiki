@@ -2,14 +2,15 @@
 Github og Git brukes til distribusjon og versjonskontroll av maler og vedlegg til R110 Modellgrunnlag. 
 
 * Navigasjon
-Siden du leser nå, kalles Github Wiki. Den fungerer som en vanlig web-side. 
-Du kan bruke menyene til høyre til å navigere i innhold på Github.
+Siden du leser nå, kalles "Wiki". Den fungerer som en vanlig web-side. 
+Du kan bruke menyene til høyre til å navigere i innholdet til R110 Github'en.
 
-Selve datafilene ligger på siden <> Code i en mappestruktur. 
+Selve datafilene ligger på siden "<> Code" i en mappestruktur. 
 Du kan navigere direkte i mappestrukturen istedenfor på Wiki-siden.
 
 * Nedlasting
-Når du har funnet en fil eller mappe, kan den lastes ned til din PC.
+Du kan laste ned datafiler fra siden "<> Code" til din PC.
+
 
  
 
