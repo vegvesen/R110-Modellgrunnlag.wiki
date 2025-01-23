@@ -26,6 +26,8 @@ Klikk knappen vist her for å laste ned filen:
  
 [[https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/Github_adm/images/nedlasting2.png]]
 
+For maler med mange enkeltfiler, f. eks lagstrukturer, blir det publisert zip-filer som inneholder samtlige filer. 
+
 
 
 
