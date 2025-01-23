@@ -38,16 +38,16 @@ Endringsforslag og innspill til håndboken sendes: r110@vegvesen.no
 
 ** Informasjonsmodellering
 VU53 prosjektet skulle undersøke om informasjonsmodellering kunne bidra til å effektivisere vegprosjekter. Prosjektet besluttet, etter å ha evaluert ulike tilnærminger, å utarbeide informasjonsmodeller i henhold til rammeverket for geografisk infrastruktur. Erfaringene er positive, prosjektet produserte på kort tid standardiserte informasjonsmodeller for flere fag, Informasjonsmodellene kan benyttes ved bestilling, utarbeidelse og kontroll av prosjekterte og registrerte data. Informasjonsmodellene muliggjør dataleveranser av 3D-modeller på åpent format med langt mer informasjon om objekttyper og egenskapsdata enn før. Modeller på åpent format kan flyte mellom systemer og benyttes i planlegging, bygging, og  i forvaltning, drift og vedlikehold av veg.
-Les om bakgrunn for- og formålet med UML-modelleringsprosjektet her.Les om publisering av filer fra prosjektet på GitHub her.
 
 *** UML-modeller 
 Modelleringsspråket UML er benyttet for å lage informasjonsmodellene. UML-modellene definerer objekttyper med egenskapskrav slik de er definert i Statens vegvesens håndbøker i diagrammer. UML-diagrammene definerer i tillegg regler for- og relasjoner mellom objekttyper, det muliggjør en hierarkisk beskrivelse med arv av egenskaper. UML-modellene er, til forskjell fra håndbøkene, maskintolkbare, og kan f. eks brukes til å etablere objektbiblioteker i prosjekteringsprogramvare. UML-modellene er utviklet i tråd med nasjonalt teknologisk rammeverk for geografisk informasjon. 
 
 - Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for UML-modeller på html-format som ble produsert i VU53-prosjektet. Html-modellene er statiske og benyttes til å se på innholdet i UML-modellene. 
-- UML-modellene er også tilgjengelige i SOSI Modellregister. Disse kan editeres og benyttes til å produsere XSD-skjema mm.
+- UML-modellene er også tilgjengelige i [[https://sosi.geonorge.no/veiledere/installasjonsveileder/index.html][SOSI Modellregister]]. Disse kan editeres og benyttes til å produsere XSD-skjema mm.
 
 *** XSD-skjema
-UML-modellene er diagrammer som kan produseres og leses av mennesker. UML-diagrammene kan automatisk oversettes til XSD-skjema.  XSD-skjema har samme faglige innhold (objekttyper/egenskapskrav) som UML-modellene, og informasjonene er strukturert på en standardisert form og er maskintolkbar. XSD-skjema definerer regler for hvordan et datasett skal leveres. XSD-skjema kan blant annet brukes av programvareutviklere til å etablere eksport av prosjekterte modeller fra prosjekteringssystemer til åpent format, slik at de prosjekterte objektene får navn og egneskapsdata i henhold til XSD-skjema. XSD-skjema kan også brukes til å kontrollere og validere dataleveranser på åpne formater. Kartverket har utviklet en GML-validator som automatisk kontrollerer innholdet i GML-filer mot regler i XSD-skjema.
+UML-modellene er diagrammer som kan produseres og leses av mennesker. UML-diagrammene kan automatisk oversettes til XSD-skjema.  XSD-skjema har samme faglige innhold (objekttyper/egenskapskrav) som UML-modellene, og informasjonene er strukturert på en standardisert form og er maskintolkbar. XSD-skjema definerer regler for hvordan et datasett skal leveres. XSD-skjema kan blant annet brukes av programvareutviklere til å etablere eksport av prosjekterte modeller fra prosjekteringssystemer til åpent format, slik at de prosjekterte objektene får navn og egneskapsdata i henhold til XSD-skjema. XSD-skjema kan også brukes til å kontrollere og validere dataleveranser på åpne formater. 
+- Kartverket har utviklet en GML-validator som automatisk kontrollerer innholdet i GML-filer mot regler i XSD-skjema.
 - Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for oversikt over XSD-skjema som ble produsert i VU53-prosjektet.
 
 *** GML som utvekslingsformat
@@ -55,7 +55,7 @@ Formålet med det teknologiske rammeverket er å etablere et regelsett for hvord
 
 I VU53-prosjektet er det etablert noen eksempeldatasett på GML-format:
 - Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for GML-filer som kan vises i Focus GML-viewer (se "Programvare" under) eller importeres til prosjekteringsprogramvare som har importfunksjonalitet.
-- Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for GML-filer som kan vises i web-browser
+- Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for GML-filer som kan vises i web-browser.
 
 
 *** Programvare for å vise- og kontrollere GML-filer
