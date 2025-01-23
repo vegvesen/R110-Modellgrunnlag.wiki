@@ -4,4 +4,18 @@
 ** Formål
 Statens vegvesens utviklingstiltak VU53 Modellbaserte vegprosjekter videreutviklet modellbasert arbeidsmetode definert i håndbok [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071942][V770 Modellgrunnlag.]]
 
-[[https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/VU53_Modellbaserte-vegprosjekter/2025_Modellbasert-prosjektgjennomf%C3%B8ring.pdf][Last ned presentasjon om R110 Modellgrunnlag og modellbasert arbeidsmetode her.]] 
+[[https://drive.google.com/file/d/1G8l3Yn_Z3Wvp_r82KKwTpY1wWKl8UOqQ/view?usp=sharing][Se presentasjon om bakgrunn og formål med R110 Modellgrunnlag og modellbasert arbeidsmetode her.]] 
+
+** Omfang
+Ny [[https://www.vegvesen.no/fag/publikasjoner/handboker/om-handbokene][retningslinje]] med krav til dokumentasjonen som utarbeides i vegprosjekter:
+Erstatter V770 Modellgrunnlag og R700 Tegningsgrunnlag
+Undersøke om informasjonsmodellering kan effektivisere dataflyt i vegprosjekter
+Undersøke hvordan modelldata i større grad kan utveksles på åpne formater
+Anbefale metoder for arkivering og gjenbruk av modelldata
+Testing/utvikling av ny programvare
+Etablere opplæring i modellbasert arbeidsmetode
+
+** Organisering
+Prosjektet VU53 Modellbaserte vegprosjekter inngår i en pakke med virksomhetsutviklingstiltak som har blitt prioritert av ledelsen i Statens vegvesen.
+Prosjeket ble startet i Vegdirektoratet i 2018 og ble flyttet til Utbyggingsavdelingen i 2019 etter at Statens vegvesen ble omorganisert
+Prosjektet ble avsluttet i 2022
