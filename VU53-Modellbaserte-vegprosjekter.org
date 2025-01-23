@@ -78,8 +78,7 @@ Vi håper flere kan bidra slik at vi får flere praktiske eksempler på hvordan 
 Programvareutviklere som ønsker å teste må gjerne ta kontakt. 
 
 *** Oversikt over UML-modeller, XSD-skjema, GML-testfiler som ble produsert i VU53
-Tabellen [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her viser]] hvilke av dokumentasjonstypene  i R110 Modellgrunnlag det er utviklet UML-modell, XSD-skjema eller GML-testfiler for. 
+Tabellen [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] viser hvilke av dokumentasjonstypene  i R110 Modellgrunnlag det er utviklet UML-modell, XSD-skjema eller GML-testfiler for. 
 Det er tatt med skisser med utkast til hva som var tenkt modellert i tillegg, disse kan brukes som veiledning til hvilke objekttyper og (i noen tilfeller) egenskapsdata de aktuelle modellene kan inneholde når det ikke finnes UML-modell. 
 Til sist er det tatt med oversikt over fellesmoduler som ble utviklet i prosjektet. Typisk for disse er at de gjenbrukes/refereres til i flere av UML-modellene. 
 
-Passord til Miro-skisser: VU532023
