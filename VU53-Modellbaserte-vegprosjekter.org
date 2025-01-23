@@ -2,9 +2,9 @@
 
 * Informasjon om prosjektet
 ** Formål
-Statens vegvesens utviklingstiltak VU53 Modellbaserte vegprosjekter videreutviklet modellbasert arbeidsmetode definert i håndbok [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071942][V770 Modellgrunnlag.]]
+Prosjektet videreutviklet modellbasert arbeidsmetode definert i håndbok [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071942][V770 Modellgrunnlag.]]
 
-[[https://drive.google.com/file/d/1G8l3Yn_Z3Wvp_r82KKwTpY1wWKl8UOqQ/view?usp=sharing][Se presentasjon om bakgrunn og formål med R110 Modellgrunnlag og modellbasert arbeidsmetode her.]] 
+Se [[https://drive.google.com/file/d/1G8l3Yn_Z3Wvp_r82KKwTpY1wWKl8UOqQ/view?usp=sharing][presentasjon]] om bakgrunn og formål med R110 Modellgrunnlag og modellbasert arbeidsmetode her.
 
 ** Omfang
 Ny [[https://www.vegvesen.no/fag/publikasjoner/handboker/om-handbokene][retningslinje]] med krav til dokumentasjonen som utarbeides i vegprosjekter:
