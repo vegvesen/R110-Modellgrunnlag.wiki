@@ -1,0 +1,7 @@
+[Informasjon om prosjektet som utviklet R110 Modellgrunnlag og informasjonsmodeller](https://sites.google.com/view/modellbaserte-vegprosjekter/om-prosjektet)
+
+* Informasjon om prosjektet
+** Formål
+Statens vegvesens utviklingstiltak VU53 Modellbaserte vegprosjekter videreutviklet modellbasert arbeidsmetode definert i håndbok [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071942][V770 Modellgrunnlag.]]
+
+[[https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/VU53_Modellbaserte-vegprosjekter/2025_Modellbasert-prosjektgjennomf%C3%B8ring.pdf][Last ned presentasjon om R110 Modellgrunnlag og modellbasert arbeidsmetode her.]] 
