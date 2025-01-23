@@ -43,28 +43,28 @@ Les om bakgrunn for- og formålet med UML-modelleringsprosjektet her.Les om pub
 *** UML-modeller 
 Modelleringsspråket UML er benyttet for å lage informasjonsmodellene. UML-modellene definerer objekttyper med egenskapskrav slik de er definert i Statens vegvesens håndbøker i diagrammer. UML-diagrammene definerer i tillegg regler for- og relasjoner mellom objekttyper, det muliggjør en hierarkisk beskrivelse med arv av egenskaper. UML-modellene er, til forskjell fra håndbøkene, maskintolkbare, og kan f. eks brukes til å etablere objektbiblioteker i prosjekteringsprogramvare. UML-modellene er utviklet i tråd med nasjonalt teknologisk rammeverk for geografisk informasjon. 
 
-- Klikk her for UML-modeller på html-format som ble produsert i VU53-prosjektet. Html-modellene er statiske og benyttes til å se på innholdet i UML-modellene. 
+- Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for UML-modeller på html-format som ble produsert i VU53-prosjektet. Html-modellene er statiske og benyttes til å se på innholdet i UML-modellene. 
 - UML-modellene er også tilgjengelige i SOSI Modellregister. Disse kan editeres og benyttes til å produsere XSD-skjema mm.
 
 *** XSD-skjema
 UML-modellene er diagrammer som kan produseres og leses av mennesker. UML-diagrammene kan automatisk oversettes til XSD-skjema.  XSD-skjema har samme faglige innhold (objekttyper/egenskapskrav) som UML-modellene, og informasjonene er strukturert på en standardisert form og er maskintolkbar. XSD-skjema definerer regler for hvordan et datasett skal leveres. XSD-skjema kan blant annet brukes av programvareutviklere til å etablere eksport av prosjekterte modeller fra prosjekteringssystemer til åpent format, slik at de prosjekterte objektene får navn og egneskapsdata i henhold til XSD-skjema. XSD-skjema kan også brukes til å kontrollere og validere dataleveranser på åpne formater. Kartverket har utviklet en GML-validator som automatisk kontrollerer innholdet i GML-filer mot regler i XSD-skjema.
-- Klikk her for oversikt over XSD-skjema som ble produsert i VU53-prosjektet.
+- Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for oversikt over XSD-skjema som ble produsert i VU53-prosjektet.
 
 *** GML som utvekslingsformat
 Formålet med det teknologiske rammeverket er å etablere et regelsett for hvordan nasjonal geografisk informasjon skal kunne flyte på en god måte.  I det teknologiske rammeverket benyttes UML-modellene og XSD-skjemaene til å beskrive regler for hvordan data skal produseres. Tradisjonelt er geografisk informasjon beskrevet med 2D-geometri eller forenklet 3D-geometri. I UML-modellene til VU53 prosjektet, er det etablert støtte for romlig 3D-geometri.  For at 3D-modeller prosjektert i et hvilket som helst prosjekteringssystem skal kunne utveksles med andre systemer, må modellene leveres på et åpent, standardisert format. Det teknologiske rammeverket benytter GML som åpent utvekslingsformat.  Før et prosjekteringssystem kan eksportere data til GML-format i henhold til reglene i XSD-skjema, må det etableres konverteringsregler mellom systemets interne objektdefinisjoner og XSD-skjemaets objektdefinisjoner. Siden det nasjonale teknologiske rammerveket bygger på internasjonale og nasjonale standarder fra ISO, OGC og SOSI, skal all nødvnedig informasjon for være tilgjengelig for programvareleverandører, slik at GML-eksport kan etableres. 
 
 I VU53-prosjektet er det etablert noen eksempeldatasett på GML-format:
-- Klikk her for GML-filer som kan vises i Focus GML-viewer (se "Programvare" under) eller importeres til prosjekteringsprogramvare som har importfunksjonalitet.
-- Klikk her for GML-filer som kan vises i web-browser
+- Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for GML-filer som kan vises i Focus GML-viewer (se "Programvare" under) eller importeres til prosjekteringsprogramvare som har importfunksjonalitet.
+- Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for GML-filer som kan vises i web-browser
 
 
 *** Programvare for å vise- og kontrollere GML-filer
 Prosjekterte 3D-modeller består av objekter beskrevet med romlig geometri stedfestet i koordinatsystemer. Alle punkter som definerer objektets form har en x,y,z-koordinat som beskriver et punkt i den virkelige verden. De prosjekterte modellene dermed kan benyttes til å plassere objekter, for eksempel en prefabrikert kum, på riktig sted i terrenget med landmålingsutstyr, eller til å styre maskiner til å grave, borre mm på riktig sted og til riktig nivå i terrenget med maskinstyringsutstyr. For å se på og bruke denne type data benyttes spesialisert programvare, og det er avgjørende for effektiv dataflyt at stedfestete data behandles i egnede systemer - ikke i dokumentbehandlingssystemer. 
 I forvaltning av geografisk informasjon, er det tradisjonelt benyttet GIS-verktøy som viser forenklet geometri.  I VU53 prosjektet fant vi ikke programvare som kunne vise romlig geometri på GML-format. FOCUS Software (nå Sogelink) ønsket å bistå, og utviklet en gratis viewer i samarbeid med VU53-prosjektet. Parallelt utviklet Kartverket en validator som kan sjekke innholdet i en GML-fil mot reglene i en XSD-fil. Disse to verktøyene åpner for effektivt  innsyn i- og kontroll av GML-filer.
 
-- Klikk her for info om Sogelink sin GML-viewer som ble lansert i mai 2023.
-- Klikk her for lenke til Sogelink sin GML-viewer.
-- Klikk her for Kartverkets GML-validator som kan kontrollere innhold i GML-filer mot XSD-skjema (maskinell kontroll).
+- Klikk [[https://ba-nettverket.no/forst-ute-med-gratis-gml-viewer][her]] for info om Sogelink sin GML-viewer som ble lansert i mai 2023.
+- Klikk [[https://www.focus.no/produkter/focus-gml-viewer][her]] for lenke til Sogelink sin GML-viewer.
+- Klikk [https://validator.geonorge.no/][her]] for Kartverkets GML-validator som kan kontrollere innhold i GML-filer mot XSD-skjema (maskinell kontroll).
 
 *** Eksport av GML til åpent format fra programvare
 VU53 sitt informasjonsmodelleringsprosjekt bestod av 3 arbeidspakker. 
