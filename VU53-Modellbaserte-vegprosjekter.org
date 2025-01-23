@@ -1,5 +1,3 @@
-[Informasjon om prosjektet som utviklet R110 Modellgrunnlag og informasjonsmodeller](https://sites.google.com/view/modellbaserte-vegprosjekter/om-prosjektet)
-
 * Informasjon om prosjektet
 ** Formål
 Prosjektet videreutviklet modellbasert arbeidsmetode definert i håndbok [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071942][V770 Modellgrunnlag.]]
