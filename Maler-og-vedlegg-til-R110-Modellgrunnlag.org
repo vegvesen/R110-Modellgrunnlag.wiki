@@ -2,6 +2,8 @@
 - [[https://htmlpreview.github.io/?https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/R110_Definisjoner/R110_Definisjoner.html][R110 Begreper og forkortelser]] 
 - Info: Definisjoner av begreper og forkortelser fra R110 på html-format.  
  
+[[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/Github_adm/Bilder/nedlasting.png]]
+
 ** Fagdomener 
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/R110_Fagdomener][R110 Fagdomener]]
 - Info: Oversikt over fagdomener med forslag til ansvarsfordeling for dokumentasjonstyper. På regneark-format (.odt). 
