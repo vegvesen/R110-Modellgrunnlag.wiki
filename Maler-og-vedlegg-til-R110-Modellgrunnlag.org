@@ -18,29 +18,30 @@
  - Passord for tilgang til Miro-skisser: VU532023
 
 
-
-|-------------------------+--------------+----------------+-----------------------------------+---------------|
-| Grunnlagsmodeller       | UML (HTML)   | GML-testdata   | XSD                               | Miro-skisse   |
-|-------------------------+--------------+----------------+-----------------------------------+---------------|
-| Arealplansituasjon      |              |                |                                   | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
-| Befolkning              |              |                |                                   | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
-| Bildedata               |              |                |                                   | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
-| Bygg                    |              |                |                                   | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
-| Eiendom                 |              |                |                                   | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
-| Forurensning            |              |                |                                   | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
-| Friluftsliv             |              |                |                                   | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
-| Grunnforhold            | [[https://arkitektum.github.io/UML-modellering-VU053/EARoot/EA2/EA1/EA1/EA349.htm][UML]]          |                | [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_informasjonsmodeller/samordningsmodell/situasjonsmodell/grunnforhold][grunnlagsmodellgrunnforhold.xsd]]   | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
-| Kulturarv               | [[https://arkitektum.github.io/UML-modellering-VU053/EARoot/EA2/EA1/EA1/EA349.htm][UML]]          |                | [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_informasjonsmodeller/samordningsmodell/situasjonsmodell/kulturarv][grunnlagsmodellkulturarv.xsd]]      | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
-| Landskap                | [[https://arkitektum.github.io/UML-modellering-VU053/EARoot/EA2/EA1/EA1/EA349.htm][UML]]          |                |                                   | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
-| Naturmangfold           |              |                |                                   | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
-| Naturressurser          |              |                |                                   | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
-| Næring                  |              |                |                                   | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
-| Samfunnssikkerhet       |              |                |                                   | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
-| Samferdsel              | [[https://arkitektum.github.io/UML-modellering-VU053/EARoot/EA2/EA1/EA1/EA349.htm][UML]]          |                | [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_informasjonsmodeller/samordningsmodell/situasjonsmodell/samferdsel][grunnlagsmodellsamferdsel.xsd]]     | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
-| Teknisk infrastruktur   |              |                |                                   | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
-| Terrengmodell           | [[https://arkitektum.github.io/UML-modellering-VU053/EARoot/EA2/EA1/EA1/EA349.htm][UML]]          | GML            | [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_informasjonsmodeller/samordningsmodell/situasjonsmodell/terrengmodell][grunnlagsmodellterreng.xsd]]        |               |
-| Vær og klima            |              |                |                                   | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
-|-------------------------+--------------+----------------+-----------------------------------+---------------|
+|--------------------------+-------------+---------------+----------------------------------+--------------|
+| Grunnlagsmodeller        | UML (HTML)  | GML-testdata  | XSD                              | Miro-skisse  |
+|--------------------------+-------------+---------------+----------------------------------+--------------|
+| Arealplansituasjon       |             |               |                                  | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]       |
+| Befolkning               |             |               |                                  | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]       |
+| Bildedata                |             |               |                                  | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]       |
+| Bygg                     |             |               |                                  | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]       |
+| Eiendom                  |             |               |                                  | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]       |
+| Forurensning             |             |               |                                  | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]       |
+| Friluftsliv              |             |               |                                  | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]       |
+| Grunnforhold             | [[https://arkitektum.github.io/UML-modellering-VU053/EARoot/EA2/EA1/EA1/EA349.htm][UML]]         |               | [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_informasjonsmodeller/samordningsmodell/situasjonsmodell/grunnforhold][grunnlagsmodellgrunnforhold.xsd]]  | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]       |
+| Kulturarv                | [[https://arkitektum.github.io/UML-modellering-VU053/EARoot/EA2/EA1/EA1/EA349.htm][UML]]         |               | [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_informasjonsmodeller/samordningsmodell/situasjonsmodell/kulturarv][grunnlagsmodellkulturarv.xsd]]     | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]       |
+| Landskap                 | [[https://arkitektum.github.io/UML-modellering-VU053/EARoot/EA2/EA1/EA1/EA349.htm][UML]]         |               |                                  | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]       |
+| Naturmangfold            |             |               |                                  | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]       |
+| Naturressurser           |             |               |                                  | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]       |
+| Næring                   |             |               |                                  | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]       |
+| Samfunnssikkerhet        |             |               |                                  | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]       |
+| Samferdsel               | [[https://arkitektum.github.io/UML-modellering-VU053/EARoot/EA2/EA1/EA1/EA349.htm][UML]]         |               | [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_informasjonsmodeller/samordningsmodell/situasjonsmodell/samferdsel][grunnlagsmodellsamferdsel.xsd]]    | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]       |
+| Teknisk infrastruktur    |             |               |                                  | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]       |
+| Terrengmodell            | [[https://arkitektum.github.io/UML-modellering-VU053/EARoot/EA2/EA1/EA1/EA349.htm][UML]]         | GML           | [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_informasjonsmodeller/samordningsmodell/situasjonsmodell/terrengmodell][grunnlagsmodellterreng.xsd]]       |              |
+| Vær og klima             |             |               |                                  | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]       |
+|--------------------------+-------------+---------------+----------------------------------+--------------|
+| ________________________ | ___________ | _____________ | ________________________________ | ____________ |
+|--------------------------+-------------+---------------+----------------------------------+--------------|
 
 
 |-------------------------+--------------+----------------+-----------------------------------+---------------|
@@ -72,7 +73,9 @@
 | Veg                     | [[https://arkitektum.github.io/UML-modellering-VU053/EARoot/EA2/EA1/EA2/EA644.htm][UML]]          | GML            | [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_informasjonsmodeller/samordningsmodell/tverrfagligmodell/veg][FagmodellVeg.xsd]]                  | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
 | Vegetasjon              |              |                |                                   | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
 | Vegoppmerking           | [[https://arkitektum.github.io/UML-modellering-VU053/EARoot/EA2/EA1/EA2/EA644.htm][UML]]          |                |                                   | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
-|-------------------------+--------------+----------------+-----------------------------------+---------------|
+|--------------------------+-------------+---------------+----------------------------------+--------------|
+| ________________________ | ___________ | _____________ | ________________________________ | ____________ |
+|--------------------------+-------------+---------------+----------------------------------+--------------|
 
 
 |-------------------------+--------------+----------------+-----------------------------------+---------------|
@@ -87,8 +90,9 @@
 | Polyface Mesh           | [[https://arkitektum.github.io/UML-modellering-VU053/EARoot/EA1/EA5/EA179.htm][UML]]          |                | [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_informasjonsmodeller/fellesmoduler/polyface-mesh][SVV_PolyfaceMesh.xsd]]              |               |
 | Vegprosjekt             | [[https://arkitektum.github.io/UML-modellering-VU053/EARoot/EA4/EA1934.htm][UML]]          |                | [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_informasjonsmodeller/fellesmoduler/vegprosjekt][SVV_Vegprosjekt.xsd]]               |               |
 | Grunnlagsdata           |              |                | [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_informasjonsmodeller/fellesmoduler/grunnlagsdata][Grunnlagsdata.xsd]]                 |               |
-|-------------------------+--------------+----------------+-----------------------------------+---------------|
-
+|--------------------------+-------------+---------------+----------------------------------+--------------|
+| ________________________ | ___________ | _____________ | ________________________________ | ____________ |
+|--------------------------+-------------+---------------+----------------------------------+--------------|
 
 
 
