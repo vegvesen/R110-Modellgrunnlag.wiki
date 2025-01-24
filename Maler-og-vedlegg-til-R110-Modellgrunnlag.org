@@ -18,6 +18,7 @@
  - Passord for tilgang til Miro-skisser: VU532023
 
 
+
 |-------------------------+--------------+----------------+-----------------------------------+---------------|
 | Grunnlagsmodeller       | UML (HTML)   | GML-testdata   | XSD                               | Miro-skisse   |
 |-------------------------+--------------+----------------+-----------------------------------+---------------|
@@ -39,8 +40,6 @@
 | Teknisk infrastruktur   |              |                |                                   | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
 | Terrengmodell           | [[https://arkitektum.github.io/UML-modellering-VU053/EARoot/EA2/EA1/EA1/EA349.htm][UML]]          | GML            | [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_informasjonsmodeller/samordningsmodell/situasjonsmodell/terrengmodell][grunnlagsmodellterreng.xsd]]        |               |
 | Vær og klima            |              |                |                                   | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
-|-------------------------+--------------+----------------+-----------------------------------+---------------|
-| ....................... | ............ | .............. | ................................. | ............. |
 |-------------------------+--------------+----------------+-----------------------------------+---------------|
 
 
@@ -72,17 +71,13 @@
 | Vann- og avløp          | [[https://arkitektum.github.io/UML-modellering-VU053/EARoot/EA2/EA1/EA2/EA644.htm][UML]]          | GML            | [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_informasjonsmodeller/samordningsmodell/tverrfagligmodell/vann-og-avloep][FagmodellVannOgAvloep.xsd]]         | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
 | Veg                     | [[https://arkitektum.github.io/UML-modellering-VU053/EARoot/EA2/EA1/EA2/EA644.htm][UML]]          | GML            | [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_informasjonsmodeller/samordningsmodell/tverrfagligmodell/veg][FagmodellVeg.xsd]]                  | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
 | Vegetasjon              |              |                |                                   | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
-|                         |              |                |                                   |               |
 | Vegoppmerking           | [[https://arkitektum.github.io/UML-modellering-VU053/EARoot/EA2/EA1/EA2/EA644.htm][UML]]          |                |                                   | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]        |
-|-------------------------+--------------+----------------+-----------------------------------+---------------|
-| ....................... | ............ | .............. | ................................. | ............. |
 |-------------------------+--------------+----------------+-----------------------------------+---------------|
 
 
 |-------------------------+--------------+----------------+-----------------------------------+---------------|
 | Fellesmoduler           | UML (HTML)   | GML-testdata   | XSD                               | Miro-skisse   |
 |-------------------------+--------------+----------------+-----------------------------------+---------------|
-|                         |              |                |                                   |               |
 | Generelle egenskaper    | [[https://arkitektum.github.io/UML-modellering-VU053/EARoot/EA1/EA8/EA326.htm][UML]]          |                | [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_informasjonsmodeller/fellesmoduler/generelle-egenskaper][SOSI_GenerelleEgenskaper.xsd]]      |               |
 | Alignment               | [[https://arkitektum.github.io/UML-modellering-VU053/EARoot/EA1/EA1/EA19.htm][UML]]          |                | [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_informasjonsmodeller/fellesmoduler/alignment][SVV_Alignment.xsd]]                 |               |
 | Framføringsvei          |              |                | [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_informasjonsmodeller/fellesmoduler/Framfoeringsvei][SVV_Framfoeringsvei.xsd]]           |               |
@@ -93,8 +88,7 @@
 | Vegprosjekt             | [[https://arkitektum.github.io/UML-modellering-VU053/EARoot/EA4/EA1934.htm][UML]]          |                | [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_informasjonsmodeller/fellesmoduler/vegprosjekt][SVV_Vegprosjekt.xsd]]               |               |
 | Grunnlagsdata           |              |                | [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_informasjonsmodeller/fellesmoduler/grunnlagsdata][Grunnlagsdata.xsd]]                 |               |
 |-------------------------+--------------+----------------+-----------------------------------+---------------|
-| ....................... | ............ | .............. | ................................. | ............. |
-|-------------------------+--------------+----------------+-----------------------------------+---------------|
+
 
 
 
