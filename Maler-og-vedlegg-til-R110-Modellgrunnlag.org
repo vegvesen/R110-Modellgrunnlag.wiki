@@ -16,7 +16,7 @@
  - [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/VU53-Modellbaserte-vegprosjekter#informasjonsmodellering][Om informasjonsmodellering i VU53-prosjektet]]
  - Klikk lenker i lista under for data.
  - Passord for tilgang til Miro-skisser: VU532023
-| <25>                  | <25> | <25> | <25>                | <25>        | <25>                         | <25>                         |
+
 | Grunnlagsmodeller     | UML  | GML  | XSD                 | Miro-skisse | Lagstruktur dwt              | Lagstruktur dxf              |
 |-----------------------+------+------+---------------------+-------------+------------------------------+------------------------------|
 | Arealplansituasjon    |      |      |                     | [[https://miro.com/app/board/uXjVNZMaioA=/?moveToWidget=3458764571583769447&cot=14][Skisse]]      |                              |                              |
