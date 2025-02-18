@@ -128,7 +128,7 @@
 | beregnet-linje | 80000-89900 | Sideanlegg               |
 | beregnet-linje | 90000-99900 | Annet                    |
 
-- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_objektkodeliste][Objektkodeliste]]
+- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/][Beregnede-linjer]]
 - Info: Linjenummer og -navn som benyttes ved prosjektering av beregnede linjer for veg, f. eks senterlinje (alignment)
 
 ** Regelverk
