@@ -112,11 +112,9 @@
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_maler-for-prosjektering/tegningsbokstaver][Tegningsnavn- og bokstav]]
 - Info: Oversikt over tegningsnavn og - bokstav på .txt format
 
-** Objektkodeliste 
-- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_objektkodeliste][Objektkodeliste]]
-- Info: Objekttyper som kan inngå i grunnlags- og fagmodeller. Foreløpig kun utarbeidet for modelltyper hvor det finnes UML-modell. Regneark-format (.odt). 
-
-** Beregnede linjer
+*** 
+- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/][Beregnede-linjer]]
+- Info: Linjenummer og -navn som benyttes ved prosjektering av beregnede linjer for veg, f. eks senterlinje (alignment)
 
 | Objektnavn     | Linjenummer | Vegtype                  |
 |----------------+-------------+--------------------------|
@@ -128,8 +126,11 @@
 | beregnet-linje | 80000-89900 | Sideanlegg               |
 | beregnet-linje | 90000-99900 | Annet                    |
 
-- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/][Beregnede-linjer]]
-- Info: Linjenummer og -navn som benyttes ved prosjektering av beregnede linjer for veg, f. eks senterlinje (alignment)
+
+** Objektkodeliste 
+- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_objektkodeliste][Objektkodeliste]]
+- Info: Objekttyper som kan inngå i grunnlags- og fagmodeller. Foreløpig kun utarbeidet for modelltyper hvor det finnes UML-modell. Regneark-format (.odt). 
+
 
 ** Regelverk
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_regelverk][R110 Regelverk]]
