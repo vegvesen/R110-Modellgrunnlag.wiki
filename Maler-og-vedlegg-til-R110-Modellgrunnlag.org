@@ -116,6 +116,21 @@
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_objektkodeliste][Objektkodeliste]]
 - Info: Objekttyper som kan inngå i grunnlags- og fagmodeller. Foreløpig kun utarbeidet for modelltyper hvor det finnes UML-modell. Regneark-format (.odt). 
 
+** Beregnede linjer
+
+| Objektnavn     | Linjenummer | Vegtype                  |
+|----------------+-------------+--------------------------|
+| beregnet-linje | 10000-19900 | Primærveg                |
+| beregnet-linje | 200000-3990 | Sekundærveg              |
+| beregnet-linje | 40000-59900 | Kryssområder             |
+| beregnet-linje | 60000-69900 | Andre underordnede veger |
+| beregnet-linje | 70000-79900 | Gang- og sykkelveger     |
+| beregnet-linje | 80000-89900 | Sideanlegg               |
+| beregnet-linje | 90000-99900 | Annet                    |
+
+- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_objektkodeliste][Objektkodeliste]]
+- Info: Linjenummer og -navn som benyttes ved prosjektering av beregnede linjer for veg, f. eks senterlinje (alignment)
+
 ** Regelverk
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_regelverk][R110 Regelverk]]
 - Info: Oversikt over relevant regelverk på regneark-format. NB: Utdatert innhold og lenker, skal oppdateres. 
