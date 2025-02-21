@@ -8,8 +8,8 @@
 ** Omfang
 - Etablere en ny håndbok av typen [[https://www.vegvesen.no/fag/publikasjoner/handboker/om-handbokene][retningslinje]] med krav til dokumentasjonen som utarbeides i vegprosjekter. 
 - Ny håndbok erstatter V770 Modellgrunnlag og R700 Tegningsgrunnlag
-- Undersøke om informasjonsmodellering kan effektivisere dataflyt i vegprosjekter
-- Undersøke hvordan modelldata i større grad kan utveksles på åpne formater
+- Undersøke om informasjonsmodeller kunne effektivisere dataflyt i vegprosjekter
+- Undersøke hvordan modeller i større grad kan utveksles på åpne formater
 - Anbefale metoder for arkivering og gjenbruk av modelldata
 - Testing/utvikling av ny programvare
 - Etablere opplæring i modellbasert arbeidsmetode
