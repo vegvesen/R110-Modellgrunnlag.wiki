@@ -1,5 +1,3 @@
-* *(under arbeid)*
-
 * Informasjon om prosjektet
 ** Formål
 - Prosjektet videreutviklet modellbasert arbeidsmetode definert i håndbok [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071942][V770 Modellgrunnlag.]]
@@ -18,7 +16,7 @@
 - VU53 var del av en pakke med virksomhetsutviklingstiltak som ble prioritert av ledelsen i Statens vegvesen.
 - Prosjeket ble startet i Vegdirektoratet i 2019.
 - Prosjektet ble flyttet til Utbyggingsavdelingen ved årsskiftet 2019/2020 da Statens vegvesen ble omorganisert.
-- Prosjektet ble avsluttet i 2022.
+- Prosjektet ble avsluttet i 2023.
 
 * Resultater
 ** Håndbok R110 Modellgrunnlag
