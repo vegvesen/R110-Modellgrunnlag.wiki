@@ -71,6 +71,7 @@ Informasjonsmodellene kan benyttes til følgende formål:
 
 **** UML-modeller 
 - [[https://en.wikipedia.org/wiki/Unified_Modeling_Language][UML]] står for Unified Modelling Language og benyttes til å modellere informasjon og datasystemer.
+- UML-modellene er diagrammer som kan produseres og leses av mennesker, men de kan eksporteres til maskintolkbart format. 
 - I VU53 prosjektet ble det besluttet å laget én UML-modell for hver dokumentasjonstype definert i R110 Modellgrunlag.
 - En alternativ tilnærming ville ha vært å etablere en felles UML-modell som skulle dekke alle dokumentasjonstyper. 
 - UML-modellene inneholder komponenter definert i R110 Modellgrunnlag kap. 1.1.3: 
@@ -88,7 +89,6 @@ Informasjonsmodellene kan benyttes til følgende formål:
 
 **** XSD-skjema
 - [[https://en.wikipedia.org/wiki/XML_Schema_(W3C)][XSD]] står for XML Schema Definition og er en maskintolkbar versjon av UML-modellene.
-- UML-modellene er diagrammer som kan produseres og leses av mennesker. 
 - UML-diagrammene kan eksporteres til XSD-skjema.  
 - XSD-skjema har samme faglige innhold, objekttyper/egenskapskrav, som UML-modellene.
 - Informasjonen i XSD-skjemaet er på XML-format. 
