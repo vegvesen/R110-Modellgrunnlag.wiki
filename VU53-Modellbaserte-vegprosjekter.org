@@ -30,13 +30,14 @@
   - [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071946][R700 Tegningsgrunnlag]]
 
 ** Informasjonsmodeller
-VU53 prosjektet undersøke om informasjonsmodellering kunne bidra til å effektivisere vegprosjekter. 
+VU53 prosjektet undersøkte om informasjonsmodeller kunne bidra til å effektivisere vegprosjekter. 
 
 *** Metodikk
 - Prosjektet besluttet, etter å ha evaluert ulike tilnærminger, å utarbeide informasjonsmodeller i henhold til [[https://www.geonorge.no/Geodataarbeid/Norge-digitalt/geografisk-infrastruktur/][rammeverket for geografisk infrastruktur]]. 
 - Det ble gjennomført tilbudskonkurranse for å hente inn rådgivere med kompetanse på UML-modellering.
-- Samtidig ble det laget skisser med oversikt over hvilke objekttyper som skulle inngå i ulike grunnlags- og fagmodeller. 
+- Prosjektet lagde skisser over hvilke objekttyper som skulle inngå i ulike grunnlags- og fagmodeller. 
 - Statens vegvesens håndbøker og SOSI fagområdestandarder var kilder til objekt- og egenskapsdefinisjoner.
+- Rådgiver utarbeidet UML-modeller med utgangspunkt i skissene og annen informasjon.
 
 *** Erfaringer 
 - Da rådgiver var engasjert, ble det først gjennomført en pilot for å teste metodikken. 
@@ -45,8 +46,16 @@ VU53 prosjektet undersøke om informasjonsmodellering kunne bidra til å effekti
 
 *** Hva inngår i informasjonsmodellene til VU53?
 - Informasjonsmodellene består av: 
- - UML-modell - diagrammer som viser objekttyper, relasjoner mellom objekttyper og egenskapsdata knyttet til objekttypene. 
- - XSD-skjema - maskintolkbare versjoner av UML-modellene
+ - UML-modell: Diagrammer som viser objekttyper, relasjoner mellom objekttyper og egenskapsdata knyttet til objekttypene. 
+ - XSD-skjema: Maskintolkbare versjoner av UML-modellene.
+
+*** Hva er nasjonalt rammeverk for geografisk infrastruktur?
+For at geografisk informasjon skal flyte godt på nasjonalt nivå, må ulike teknologier fungere sammen. 
+Teknologisk rammeverk spesifiserer krav som sikrer teknologisk samvirke mellom leverandørene.
+- Rammeverket eies av [[https://www.regjeringen.no/no/tema/plan-bygg-og-eiendom/kart/geodata/id2903023/][Kommunal- og distriktsdepartementet (KDD)]]
+- Rammeverket er forankret i [[https://www.geonorge.no/Geodataarbeid/Norge-digitalt/geografisk-infrastruktur/teknologisk-rammeverk/for-produkteiere-og-beslutningstakere/lover-forskrifter-og-overordnete-foringer/][Geodataloven og annet regelverk]]
+- Rammeverket bygger på internasjonale og nasjonale  [[https://www.geonorge.no/Geodataarbeid/Norge-digitalt/geografisk-infrastruktur/teknologisk-rammeverk/for-produkteiere-og-beslutningstakere/standarder/][standarder for informasjonsmodellering]]
+- Rammeverket 
 
 *** Hva er formålet med informasjonsmodellene?
 - Informasjonsmodellene kan benyttes til følgende formål:
