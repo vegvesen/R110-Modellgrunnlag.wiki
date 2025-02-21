@@ -1,0 +1,13 @@
+*** Gjeldende versjon av R110
+- [[https://www.vegvesen.no/fag/publikasjoner/handboker/handboker-fullstendig-liste/][Håndboken er publisert på vegvesen.no]]
+- [[https://www.vegvesen.no/globalassets/fag/handboker/hb-r110.pdf][Direktelenke til R110 Modellgrunnlag]]
+- [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki][Informasjonsmodeller, maler og vedlegg til R110 Modellgrunnlag]] 
+
+*** Revisjon av håndbok R110
+Planen er å revidere håndboken årlig. 
+Første revisjon ble publisert i november 2024. 
+Endringsforslag og innspill til håndboken sendes: r110@vegvesen.no
+
+*** Håndbok R110 erstatter
+- [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071942][V770 Modellgrunnlag]]
+- [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071946][R700 Tegningsgrunnlag]]
