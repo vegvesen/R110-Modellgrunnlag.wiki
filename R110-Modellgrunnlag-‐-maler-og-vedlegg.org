@@ -11,9 +11,9 @@
 - Info: Liste over grunnlagsdatasett som kan benyttes ved prosjektering av grunnlagsmodeller. 
 
 ** Informasjonsmodeller
-- Under utvikling
 - Info: 
  - [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/VU53-Modellbaserte-vegprosjekter#informasjonsmodellering][Om informasjonsmodellering i VU53-prosjektet]]
+- UML-modellene er også tilgjengelige i [[https://sosi.geonorge.no/veiledere/installasjonsveileder/index.html][SOSI Modellregister]]. Disse kan editeres og benyttes til å produsere XSD-skjema mm.
  - Klikk lenker i lista under for data.
  - Passord for tilgang til Miro-skisser: VU532023
 
