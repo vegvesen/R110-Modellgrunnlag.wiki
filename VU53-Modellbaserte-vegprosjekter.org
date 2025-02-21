@@ -29,11 +29,41 @@
   - [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071942][V770 Modellgrunnlag]]
   - [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071946][R700 Tegningsgrunnlag]]
 
-** Informasjonsmodellering
-VU53 prosjektet skulle undersøke om informasjonsmodellering kunne bidra til å effektivisere vegprosjekter. Prosjektet besluttet, etter å ha evaluert ulike tilnærminger, å utarbeide informasjonsmodeller i henhold til rammeverket for geografisk infrastruktur. Erfaringene er positive, prosjektet produserte på kort tid standardiserte informasjonsmodeller for flere fag, Informasjonsmodellene kan benyttes ved bestilling, utarbeidelse og kontroll av prosjekterte og registrerte data. Informasjonsmodellene muliggjør dataleveranser av 3D-modeller på åpent format med langt mer informasjon om objekttyper og egenskapsdata enn før. Modeller på åpent format kan flyte mellom systemer og benyttes i planlegging, bygging, og  i forvaltning, drift og vedlikehold av veg.
+** Informasjonsmodeller
+VU53 prosjektet undersøke om informasjonsmodellering kunne bidra til å effektivisere vegprosjekter. 
+
+*** Metodikk
+- Prosjektet besluttet, etter å ha evaluert ulike tilnærminger, å utarbeide informasjonsmodeller i henhold til [[https://www.geonorge.no/Geodataarbeid/Norge-digitalt/geografisk-infrastruktur/][rammeverket for geografisk infrastruktur]]. 
+- Det ble gjennomført tilbudskonkurranse for å hente inn rådgivere med kompetanse på UML-modellering.
+- Samtidig ble det laget skisser med oversikt over hvilke objekttyper som skulle inngå i ulike grunnlags- og fagmodeller. 
+- Statens vegvesens håndbøker og SOSI fagområdestandarder var kilder til objekt- og egenskapsdefinisjoner.
+
+*** Erfaringer 
+- Da rådgiver var engasjert, ble det først gjennomført en pilot for å teste metodikken. 
+- I piloten ble informasjonsmodell for grunnlagsmodell Terreng og fagmodell Veg produsert i løpet av et par måneder. 
+- Erfaringene var positive, og VU53 anbefalte å utarbeide UML-modell for samtlige dokumentasjonstyper i R110 Modellgrunnlag.
+
+*** Hva inngår i informasjonsmodellene til VU53?
+- Informasjonsmodellene består av: 
+ - UML-modell - diagrammer som viser objekttyper, relasjoner mellom objekttyper og egenskapsdata knyttet til objekttypene. 
+ - XSD-skjema - maskintolkbare versjoner av UML-modellene
+
+*** Hva er formålet med informasjonsmodellene?
+- Informasjonsmodellene kan benyttes til følgende formål:
+ - Bestilling av data: Informasjonsmodellen definerer hva som skal produseres og leveres.
+ - Etablere objektdefinisjoner i programvare, det effektiviserer prosjekteringen.
+ - Kontroll av data kan automatiseres, datasett kontrolleres mot XSD-skjema.
+ - Informasjonsmodellene muliggjør dataleveranser av 3D-modeller på åpent format med standardiserte objektnavn og egenskapsdata. 
+
 
 *** UML-modeller 
-Modelleringsspråket UML er benyttet for å lage informasjonsmodellene. UML-modellene definerer objekttyper med egenskapskrav slik de er definert i Statens vegvesens håndbøker i diagrammer. UML-diagrammene definerer i tillegg regler for- og relasjoner mellom objekttyper, det muliggjør en hierarkisk beskrivelse med arv av egenskaper. UML-modellene er, til forskjell fra håndbøkene, maskintolkbare, og kan f. eks brukes til å etablere objektbiblioteker i prosjekteringsprogramvare. UML-modellene er utviklet i tråd med nasjonalt teknologisk rammeverk for geografisk informasjon. 
+UML-modellene: 
+- definerer objekttyper med egenskapskrav i diagrammer. 
+- definerer relasjoner mellom objekttyper, det muliggjør en hierarkisk beskrivelse med arv av egenskaper.
+- er, til forskjell fra håndbøkene, maskintolkbare, og kan f. eks brukes til å etablere objektbiblioteker i prosjekteringsprogramvare. 
+- er utviklet i tråd med nasjonalt teknologisk rammeverk for geografisk informasjon. 
+- er utviklet
+
 
 - Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for UML-modeller på html-format som ble produsert i VU53-prosjektet. Html-modellene er statiske og benyttes til å se på innholdet i UML-modellene. 
 - UML-modellene er også tilgjengelige i [[https://sosi.geonorge.no/veiledere/installasjonsveileder/index.html][SOSI Modellregister]]. Disse kan editeres og benyttes til å produsere XSD-skjema mm.
