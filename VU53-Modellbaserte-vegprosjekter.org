@@ -61,9 +61,8 @@ Teknologisk rammeverk spesifiserer krav som sikrer teknologisk samvirke mellom l
 Informasjonsmodellene kan benyttes til følgende formål:
 - Bestilling av data: Informasjonsmodellen definerer hva som skal produseres og leveres.
 - Etablere objektdefinisjoner i programvare, det effektiviserer prosjekteringen.
+- Effektiv produksjon av 3D-modeller med standardisert informasjon på åpent format. 
 - Kontroll av data kan automatiseres, datasett kontrolleres mot XSD-skjema.
-- Informasjonsmodellene muliggjør dataleveranser av 3D-modeller på åpent format med standardiserte objektnavn og egenskapsdata. 
-
 
 *** UML-modeller 
 - I VU53 prosjektet ble det besluttet å laget én UML-modell for hver dokumentasjonstype definert i R110 Modellgrunlag.
