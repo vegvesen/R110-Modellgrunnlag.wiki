@@ -96,7 +96,8 @@ Informasjonsmodellene kan benyttes til følgende formål:
 
 *** Praktisk bruk av informasjonsmodellene
 **** Etablere objektbiblioteker i programvare
-- XSD-skjema er en standardisert måte å beskrive informasjonskrav på som kan benyttes av programvareutviklere.
+- XSD-skjema er et entydig krav til hvilken informasjon som skal leveres. 
+- XSD-skjema er utarbeidet i henhold til internasjonale og nasjonale standarder, og kan brukes av programvareutviklere.
 - XSD-skjema for grunnlagsmodell Terreng inneholder f. eks definisjon av objekttyper og egenskaper Statens vegvesen ønsker levert for en terrengmodell.
 - For at det skal være enkelt for prosjekterende å levere data i henhold til kravet, må objekttyper og egenskapsdata være tilgjengelig i programvare som brukes til produksjon av grunnlagsmodell Terreng.
 - Hvis det etableres objektbiblioteker i programvare basert på XSD-skjema, vil objektnavn og egenskapsdata kunne leveres på originalformat og på åpne formater.
