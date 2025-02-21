@@ -1,0 +1,17 @@
+* Når skal R110 Modellgrunnlag benyttes?
+
+Se R110 Modellgrunnlag, kapittel Gyldighet/Fravik: 
+R110 Modellgrunnlag skal benyttes i Statens vegvesens prosjekter.
+• Retningslinjen har krav formulert med verbet "skal".
+• Verbet "kan" beskriver anbefalt praksis.
+
+R110 Modellgrunnlag skal benyttes i vegprosjekter i regi av Statens vegvesen som startes opp etter at håndboken ble publisert.
+I pågående prosjekter, der det er beskrevet i kontrakt at V770 Modellgrunnlag og R700 Tegningsgrunnlag skal benyttes, må det gjøres en vurdering.
+- I tilfeller der det ikke medfører mye endringsarbeid, bør det vurderes å benytte R110.
+- For prosjekter som har pågått en stund og har prosjektert dokumentasjon som det vil kreve merarbeid å endre, kan det være hensiktsmessig å fortsette med V770 og R700. 
+
+Det er Statens vegvesen ved prosjektleder som avgjør om pågående prosjekter skal ta i bruk R110 Modellgrunnlag istedenfor V770 og R700.
+
+
+[R110 Fagdomener](https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_fagdomener)
+Info: Oversikt over fagdomener med forslag til ansvarsfordeling for dokumentasjonstyper. På regneark-format (.odt).
