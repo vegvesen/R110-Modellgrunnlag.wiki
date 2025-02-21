@@ -25,10 +25,9 @@
 - Første versjon ble publisert våren 2023
 - R110 Modellgrunnlag revideres årlig
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/R110-Modellgrunnlag][Her finner du R110]]
-
-** Håndbok R110 erstatter
-- [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071942][V770 Modellgrunnlag]]
-- [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071946][R700 Tegningsgrunnlag]]
+- Håndbok R110 erstatter
+  - [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071942][V770 Modellgrunnlag]]
+  - [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071946][R700 Tegningsgrunnlag]]
 
 ** Informasjonsmodellering
 VU53 prosjektet skulle undersøke om informasjonsmodellering kunne bidra til å effektivisere vegprosjekter. Prosjektet besluttet, etter å ha evaluert ulike tilnærminger, å utarbeide informasjonsmodeller i henhold til rammeverket for geografisk infrastruktur. Erfaringene er positive, prosjektet produserte på kort tid standardiserte informasjonsmodeller for flere fag, Informasjonsmodellene kan benyttes ved bestilling, utarbeidelse og kontroll av prosjekterte og registrerte data. Informasjonsmodellene muliggjør dataleveranser av 3D-modeller på åpent format med langt mer informasjon om objekttyper og egenskapsdata enn før. Modeller på åpent format kan flyte mellom systemer og benyttes i planlegging, bygging, og  i forvaltning, drift og vedlikehold av veg.
