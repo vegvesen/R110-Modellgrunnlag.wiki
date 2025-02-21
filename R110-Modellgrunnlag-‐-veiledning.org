@@ -81,7 +81,7 @@ GML-filer levert i henhold til VU53 sine spesifikasjoner kan åpnes i de fleste 
 
 De kan også åpnes i Focus Software sin gratis viewer. 
 
-** Krav til åpent format?
+*** Krav til åpent format?
 Krav til åpent format spesifiseres i prosjektets konkurransegrunnlag og kontrakt. 
 Hvilket format som skal bestilles avhenger av: 
 - dokumentasjonstype
@@ -100,11 +100,11 @@ Når det ikke finnes spesifikasjoner for innholdet i åpent format i UML-modell 
 Objektkodelista til V770 Modellgrunnlag kan brukes som minimumsspesifikasjon inntil videre.
 
 Velg åpent format som i størst grad støtter formålet med dataleveransen, dette er generelle anbefalinger:
-*** Grunnlagsdata
+**** Grunnlagsdata
 - Vektordata: GML-format eller format som er best egnet hvis GML ikke er tilgjengelig, se R110 Modellgrunnlag kapittel 2.1.7
 - Bildeinformasjon/rasterdata: Se aktuelle formater fra Geonorge, velg best egnede format til formålet
 
-*** Registrerte data
+**** Registrerte data
 - Varierer med registreringsmetode og formål, se R110 Modellgrunnlag kapittel 3.
  - Landmålingsdata: GML format iht. SOSI standard
  - Skannerdata
@@ -112,18 +112,18 @@ Velg åpent format som i størst grad støtter formålet med dataleveransen, det
   - Konstruert terrengmodell og øvrige vektoriserte data skal leveres på originalformat og på GML-format iht. SOSI standard. 
  - Øvrige registreringsmetoder: Se R110 Modellgrunnlag kapittel 3. 
 
-*** Prosjekterte data 
+**** Prosjekterte data 
 - For dokumentasjonstyper hvor det er laget spesifikasjoner i UML/XSD og det er programvarestøtte for å eksportere data til GML, bør prosjekterte data bestilles på GML-format. Se tabell her for oversikt over hvilke dokumentasjonstyper som har UML/XSD-spesifikasjon.  
 - Der det ikke finnes spesifikasjon i UML/XSD kan det fortsatt være hensiktsmessig å teste GML-eksport. 
 
 - IFC kan benyttes til å se på data/tverrfaglig koordinering, men det er ikke etablert funksjonalitet i programvare for å levere IFC-filer iht. UML-spesifikasjoner. Det anbefales ikke å bestille IFC som eneste åpne format. Hvis det bestilles IFC-filer må det spesifiseres hva IFC-filene skal brukes til og hvordan innholdet i filene skal struktureres iht. krav i håndbøkene. 
 - LandXML-format spesifiseres som åpent format for prosjekterte data, men har begrenset støtte for geometri og øvrige egenskapsdata.
 
-*** Stiknings- og maskinstyring
+**** Stiknings- og maskinstyring
 Se håndbok R110 kapittel 5
 - I den grad det bestilles stiknings/maskinstyringsdata i konkurransegrunnlag, bør det spesifiseres LandXML. 
 
-*** FDV-data
+**** FDV-data
 Data til forvaltning, drift og vedlikehold kalles FDV-data.
 - Forvaltning iht. Norge digitalt/Geodataloven: GML iht. krav i teknologisk rammeverk
 - Sluttdokumentasjon til lagring/arkivering og gjenbruk i Statens vegvesens FDV-systemer:
