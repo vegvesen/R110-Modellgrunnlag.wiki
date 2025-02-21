@@ -136,6 +136,7 @@ VU53 sitt informasjonsmodelleringsprosjekt bestod av 3 arbeidspakker:
  - Informasjonsmodellene utarbeidet i VU53-prosjektet er i liten grad tilgjengelig i programvare.
 
 *** Åpne formater
+**** GML-format
 - Det teknologiske rammeverket definerer, blant andre formater, GML som åpent utvekslingsformat.  
 - I VU53-prosjektet ble det etablert noen modelltyper på GML-format:
  - Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for GML-filer som kan vises i Focus GML-viewer (se "Programvare" under) eller importeres til prosjekteringsprogramvare som har importfunksjonalitet.
