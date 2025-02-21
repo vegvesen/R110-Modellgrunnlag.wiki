@@ -33,7 +33,8 @@
 VU53 prosjektet undersøkte om informasjonsmodeller kunne bidra til å effektivisere vegprosjekter. 
 
 *** Metodikk
-- Prosjektet besluttet, etter å ha evaluert ulike tilnærminger, å utarbeide informasjonsmodeller i henhold til [[https://www.geonorge.no/Geodataarbeid/Norge-digitalt/geografisk-infrastruktur/][rammeverket for geografisk infrastruktur]]. 
+- VU53 evaluerte ulike tilnærminger for informasjonsmodellering i inn- og utland.
+ Prosjektet besluttet å utarbeide informasjonsmodeller i henhold til [[https://www.geonorge.no/Geodataarbeid/Norge-digitalt/geografisk-infrastruktur/][rammeverket for geografisk infrastruktur]]. 
 - Det ble gjennomført tilbudskonkurranse for å hente inn rådgivere med kompetanse på UML-modellering.
 - Prosjektet lagde skisser over hvilke objekttyper som skulle inngå i ulike grunnlags- og fagmodeller. 
 - Statens vegvesens håndbøker og SOSI fagområdestandarder var kilder til objekt- og egenskapsdefinisjoner.
