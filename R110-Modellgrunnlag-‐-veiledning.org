@@ -15,10 +15,10 @@ I pågående prosjekter, der det er beskrevet i kontrakt at V770 Modellgrunnlag 
 [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071942][V770 Modellgrunnlag]]
 [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071946][R700 Tegningsgrunnlag]]
     
-* Hvor finnes maler og vedlegg til V770
+* Maler og vedlegg til V770?
 Maler og vedlegg til V770 finner du [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/V770-Modellgrunnlag-%E2%80%90-maler-og-vedlegg][her]].
 
-* Hvor er krav til tegninger beskrevet?
+* Krav til tegninger?
 Krav til tegninger beskrives i R110 kapittel 5.4.2.
 En tegning er en pdf-fil med begrenset gjenbruksverdi.  
 - Det skal ikke bestilles tilbudstegninger.
@@ -31,7 +31,7 @@ Ut over det kan prosjektene vurdere hvilke tegninger som kan være nyttige, f. e
 Unngå parallell prosjektering av modeller og  tegningshefte iht. R700 Tegningsgrunnlag, det er ikke kostnadseffektivt.
 Tegninger kan like gjerne kan produseres som  skjermskudd eller utskrift fra en modell, så lenge informasjonsbehovet ivaretas.
 
-* Kan tegningsbokstaver brukes i filnavn?
+* Tegningsbokstaver i filnavn?
 Navngiving av filer beskrives i kapittel 1.10
 Tegningsbokstaver skal ikke brukes i filnavn. 
 I konkurransegrunnlag/kontrakt skal fullt navn på dokumentasjonstypen (modelltypen) benyttes for å unngå usikkerhet om hva som skal leveres. 
@@ -43,7 +43,7 @@ For å forkorte filnavn kan kapittelnummer til dokumentasjonstypen benyttes iste
 Ved overlevering av sluttdokumentasjon skal fullt navn på dokumentasjonstypen benyttes, det forenkler lesbarhet i filarkiver. 
 Vær konsekvent og bruk samme metode ved navngiving av filer i en prosjektfase, slik at navnene enkelt kan endres med skript eller lignende.
 
-* Hvilke dataformater skal dokumentasjonen leveres på?
+* Dataformater?
 Krav til dataformat beskrives i R110 Modellgrunnlag kapittel 1.9
 Alle datafiler skal leveres på (minst) to formater: 
 - programvarens originalformat 
@@ -100,7 +100,7 @@ Når det ikke finnes spesifikasjoner for innholdet i åpent format i UML-modell 
 Objektkodelista til V770 Modellgrunnlag kan brukes som minimumsspesifikasjon inntil videre.
 
 ** Velg åpent format som i størst grad støtter formålet med dataleveransen, dette er generelle anbefalinger:
-*** Grunnlagsdata fra Geonorge.no:
+*** Grunnlagsdata:
 - Vektordata: GML-format eller format som er best egnet hvis GML ikke er tilgjengelig, se R110 Modellgrunnlag kapittel 2.1.7
 - Bildeinformasjon/rasterdata: Se aktuelle formater fra Geonorge, velg best egnede format til formålet
 
@@ -119,16 +119,14 @@ Objektkodelista til V770 Modellgrunnlag kan brukes som minimumsspesifikasjon inn
 - IFC kan benyttes til å se på data/tverrfaglig koordinering, men det er ikke etablert funksjonalitet i programvare for å levere IFC-filer iht. UML-spesifikasjoner. Det anbefales ikke å bestille IFC som eneste åpne format. Hvis det bestilles IFC-filer må det spesifiseres hva IFC-filene skal brukes til og hvordan innholdet i filene skal struktureres iht. krav i håndbøkene. 
 - LandXML-format spesifiseres som åpent format for prosjekterte data, men har begrenset støtte for geometri og øvrige egenskapsdata.
 
-*** Stiknings- og maskinstyringsdata: Se håndbok R110 kapittel 5
+*** Stiknings- og maskinstyring: 
+Se håndbok R110 kapittel 5
 - I den grad det bestilles stiknings/maskinstyringsdata i konkurransegrunnlag, bør det spesifiseres LandXML. 
 
-*** Data til forvaltning, drift og vedlikehold, FDV-data: 
+*** FDV-data: 
+Data til forvaltning, drift og vedlikehold kalles FDV-data.
 - Forvaltning iht. Norge digitalt/Geodataloven: GML iht. krav i teknologisk rammeverk
 - Sluttdokumentasjon til lagring/arkivering og gjenbruk i Statens vegvesens FDV-systemer:
  - Originalformat
  - GML iht. VU53-spesifikasjoner
  - Øvrige åpne formater som er bestilt i prosjektet
-
-Kommunikasjon/se på data tverrfaglig  i åpne viewere:
-- GML iht. VU53-spesifikasjoner
-- IFC
