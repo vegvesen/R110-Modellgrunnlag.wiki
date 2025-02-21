@@ -41,7 +41,7 @@ Teknologisk rammeverk spesifiserer krav som sikrer teknologisk samvirke mellom l
 - Rammeverket er forankret i [[https://www.geonorge.no/Geodataarbeid/Norge-digitalt/geografisk-infrastruktur/teknologisk-rammeverk/for-produkteiere-og-beslutningstakere/lover-forskrifter-og-overordnete-foringer/][Geodataloven og annet regelverk]]
 - Rammeverket bygger på internasjonale og nasjonale  [[https://www.geonorge.no/Geodataarbeid/Norge-digitalt/geografisk-infrastruktur/teknologisk-rammeverk/for-produkteiere-og-beslutningstakere/standarder/][standarder for informasjonsmodellering]]
 
-*** Hva er formålet med informasjonsmodellene?
+*** Formålet med informasjonsmodellene
 Informasjonsmodellene kan benyttes til følgende formål:
 - Bestilling av data: Informasjonsmodellen definerer hva som skal produseres og leveres.
 - Etablere objektdefinisjoner i programvare, det effektiviserer prosjekteringen.
@@ -58,13 +58,16 @@ Informasjonsmodellene kan benyttes til følgende formål:
 *** Erfaringer 
 - Da rådgiver var engasjert, ble det først gjennomført en pilot for å teste metodikken. 
 - I piloten ble informasjonsmodell for grunnlagsmodell Terreng og fagmodell Veg produsert i løpet av et par måneder. 
-- Erfaringene var positive, og VU53 anbefalte for ledelsen å utarbeide UML-modell for samtlige dokumentasjonstyper i R110 Modellgrunnlag.
+- Erfaringene var positive: 
+ - Det gikk raskt å produsere informasjonsmodeller
+ - Testing viste at geometritypene som benyttes i modellbasert prosjektgjennomføring lot seg beskrive i UML/XSD og kunne etableres i GML-formatet.
+ - Produksjonen var kostnadseffektiv. 
+- VU53 anbefalte å utarbeide UML-modeller for samtlige dokumentasjonstyper i R110 Modellgrunnlag.
 
 *** Hva inngår i informasjonsmodellene til VU53?
 - Informasjonsmodellene består av: 
  - UML-modell: Diagrammer som viser objekttyper, relasjoner mellom objekttyper og egenskapsdata. 
- - XSD-skjema: Maskintolkbare versjoner av UML-modellene.
-
+ - XSD-skjema: Maskintolkbare versjoner av UML-modellene på XML-format.
 
 **** UML-modeller 
 - [[https://en.wikipedia.org/wiki/Unified_Modeling_Language][UML]] står for Unified Modelling Language og benyttes til å modellere informasjon og datasystemer.
