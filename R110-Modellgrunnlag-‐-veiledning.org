@@ -1,17 +1,134 @@
-* Når skal R110 Modellgrunnlag benyttes?
-
+* Når skal R110 benyttes?
+R110 Modellgrunnlag skal benyttes i vegprosjekter i regi av Statens vegvesen som startes opp etter at håndboken ble publisert.
 Se R110 Modellgrunnlag, kapittel Gyldighet/Fravik: 
 R110 Modellgrunnlag skal benyttes i Statens vegvesens prosjekter.
-• Retningslinjen har krav formulert med verbet "skal".
-• Verbet "kan" beskriver anbefalt praksis.
+- Retningslinjen har krav formulert med verbet "skal".
+- Verbet "kan" beskriver anbefalt praksis.
 
-R110 Modellgrunnlag skal benyttes i vegprosjekter i regi av Statens vegvesen som startes opp etter at håndboken ble publisert.
+* Skal V770 og R700 benyttes?
+V770 og R700 har status "utgått", men er tilgjengelige og kan benyttes i pågående prosjekter der det er kontraktsfestet: 
 I pågående prosjekter, der det er beskrevet i kontrakt at V770 Modellgrunnlag og R700 Tegningsgrunnlag skal benyttes, må det gjøres en vurdering.
 - I tilfeller der det ikke medfører mye endringsarbeid, bør det vurderes å benytte R110.
 - For prosjekter som har pågått en stund og har prosjektert dokumentasjon som det vil kreve merarbeid å endre, kan det være hensiktsmessig å fortsette med V770 og R700. 
+- Det er Statens vegvesen ved prosjektleder som avgjør om pågående prosjekter skal ta i bruk R110 Modellgrunnlag istedenfor V770 og R700.
 
-Det er Statens vegvesen ved prosjektleder som avgjør om pågående prosjekter skal ta i bruk R110 Modellgrunnlag istedenfor V770 og R700.
+[[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071942][V770 Modellgrunnlag]]
+[[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071946][R700 Tegningsgrunnlag]]
+    
+* Hvor finnes maler og vedlegg til V770
+Maler og vedlegg til V770 finner du [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/V770-Modellgrunnlag-%E2%80%90-maler-og-vedlegg][her]].
 
+* Hvor er krav til tegninger beskrevet?
+Krav til tegninger beskrives i R110 kapittel 5.4.2.
+En tegning er en pdf-fil med begrenset gjenbruksverdi.  
+- Det skal ikke bestilles tilbudstegninger.
+- Byggetegninger kan entreprenøren evt. selv produsere basert på modelldata, de skal ikke utarbeides/leveres av Statens vegvesen.
+- Tegninger til planmyndighet bestilles i konkurransegrunnlaget til vegprosjektet og leveres i henhold til planmyndighets krav. 
+- Tegninger til drift og vedlikehold bestilles i konkurransegrunnlaget til vegprosjekter og leveres i henhold til D&V sine krav.
 
-[R110 Fagdomener](https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_fagdomener)
-Info: Oversikt over fagdomener med forslag til ansvarsfordeling for dokumentasjonstyper. På regneark-format (.odt).
+Ut over det kan prosjektene vurdere hvilke tegninger som kan være nyttige, f. eks standardtegninger som viser normalprofil eller oversiktstegning som viser prosjektet i plan. Tegninger som skal brukes i prosjektgjennomføring, produseres i henhold til prosjektets krav. 
+
+Unngå parallell prosjektering av modeller og  tegningshefte iht. R700 Tegningsgrunnlag, det er ikke kostnadseffektivt.
+Tegninger kan like gjerne kan produseres som  skjermskudd eller utskrift fra en modell, så lenge informasjonsbehovet ivaretas.
+
+* Kan tegningsbokstaver brukes i filnavn?
+Navngiving av filer beskrives i kapittel 1.10
+Tegningsbokstaver skal ikke brukes i filnavn. 
+I konkurransegrunnlag/kontrakt skal fullt navn på dokumentasjonstypen (modelltypen) benyttes for å unngå usikkerhet om hva som skal leveres. 
+For å forkorte filnavn kan kapittelnummer til dokumentasjonstypen benyttes istedenfor navnet: 
+- Originalt: m_f-terrengforming_123456k-01.gml 
+- Alternativ 1: m_f_22_123456k-01.gml
+- Alternativ 2: 4_3_22_123456k-01.gml
+
+Ved overlevering av sluttdokumentasjon skal fullt navn på dokumentasjonstypen benyttes, det forenkler lesbarhet i filarkiver. 
+Vær konsekvent og bruk samme metode ved navngiving av filer i en prosjektfase, slik at navnene enkelt kan endres med skript eller lignende.
+
+* Hvilke dataformater skal dokumentasjonen leveres på?
+Krav til dataformat beskrives i R110 Modellgrunnlag kapittel 1.9
+Alle datafiler skal leveres på (minst) to formater: 
+- programvarens originalformat 
+- åpent format med eller uten standardisert innhold
+
+** Programvarens originalformat
+Det formatet en programvare normalt leverer data på kalles programvarens originalformat, f. eks .docx for Word eller .dwg for Autocad. 
+Statens vegvesen kan ikke spesifisere hvilket originalformat data skal leveres på i konkurransegrunnlag. 
+Det dikterer hvilken programvare tilbyder må bruke og vil være i strid med konkurranselovgivningen. 
+
+Ved kontraktsinngåelse kan Statens vegvesen og tilbyder bli enige om hvilken programvare som skal benyttes og hvilke originalformater data skal leveres på. Originalformat skal alltid leveres som sluttdokumentasjon for alle dokumentasjonstyper som inngår i kontrakten. I tillegg anbefales det å bestille situasjonsmodell, tverrfaglig modell og samordningsmodell på innsynsformater som kan åpnes i gratis innsynsverktøy, for eksempel Autodesk sitt nwd-format eller tilsvarende formater fra andre programvareutviklere. 
+
+** Åpent format
+Statens vegvesen har anledning til å stille krav om datalevereanser på åpne formater i konkurransegrunnlag. 
+At et format er åpent betyr:
+- Formatet er utviklet og dokumentert i henhold til en omforent spesifikasjon, gjerne forvaltet av en standardiseringsorganisasjon. 
+- Spesifikasjonene for formatet er fritt tilgjengelig for alle.
+
+Åpne formater kan normalt leses av flere programvarer enn originalformater. 
+Åpne formater blir brukt til utveksling av informasjon mellom ulik programvare og til arkivering/forvaltning. 
+Det varierer hvor mye informasjon fra originalformater som kan lagres på åpne formater, derfor skal alle dokumentasjonstyper bestilles på originalformatet i tillegg.
+
+For at dokumentasjon skal kunne leveres på åpne formater i henhold til SVV sitt regelverk, må det utarbeides kravspesifikasjoner til innholdet i de åpne formatene. 
+Det innebærer blant annet å definere objektnavn, egenskapsdata  mm på en standardisert måte.
+
+I VU53-prosjektet ble det utarbeidet spesifikasjoner for noen dokumentasjonstyper i modelleringsspråket UML. 
+Basert på disse spesifikasjonene kan data eksporteres fra originalformater til GML-format med  standardiserte objektnavn og egenskapsdata. 
+Få programvarer har støtte for eksport til GML-format høsten 2023, men flere leverandører jobber med GML-eksport i henhold til VU53-spesifikasjonene.
+Når eksport er på plass for en dokumentasjonstype, kan Statens vegvesen stille krav om dataleveranser på GML-format iht. VU53-spesifikasjonene for den dokumentasjonstypen.
+
+For dokumentasjonstyper som manlger spesifikasjon, vil det ikke være mulig å levere all informasjon i henhold til krav i SVV sitt regelverk på åpent format. 
+
+En typisk minimumsleveranse på åpent format er objektnavn og geometribeskrivelse.  
+GML-filer levert i henhold til VU53 sine spesifikasjoner kan åpnes i de fleste programvarer som benyttes til prosjektering. 
+
+De kan også åpnes i Focus Software sin gratis viewer. 
+
+** Hvordan spesifiseres det hvilket åpent format som skal brukes?
+Krav til åpent format spesifiseres i prosjektets konkurransegrunnlag og kontrakt. 
+Hvilket format som skal bestilles avhenger av: 
+- dokumentasjonstype
+- om det finnes krav til leveranseformat i Statens vegvesens håndbøker eller andre steder
+- om det er utarbeidet spesifikasjoner for innholdet på UML
+- bruksformål
+- eksportfunksjonalitet i programvare som benyttes til prosjektering av dokumentajsonstypen
+
+For noen dokumentasjonstyper er krav til dataformat gitt i R110 Modellgrunnlag, og da står samme krav til leveranseformat i mal for konkurransegrunnlag.  
+For eksempel er dataformat for leveranser av datasett til NVDB og FKB beskrevet i R110 kapittel 5.3.4.7, og det samme kravet står i konkurransegrunnlaget.  
+
+For dokumentasjonstyper som har UML-modell utarbeidet av VU53-prosjektet, bør det spesifiseres GML-format i konkurransegrunnlaget.
+Forutsetningen er at det finnes GML-eksport i programvare som benyttes til prosjektering av dokumentasjonstypen, det er stadig i endring og må undersøkes når konkurransegrunnlag utarbeides. 
+
+Når det ikke finnes spesifikasjoner for innholdet i åpent format i UML-modell eller annet sted, kan man få levert et minimum av informasjon - typisk geometri og objektnavn. 
+Objektkodelista til V770 Modellgrunnlag kan brukes som minimumsspesifikasjon inntil videre.
+
+** Velg åpent format som i størst grad støtter formålet med dataleveransen, dette er generelle anbefalinger:
+*** Grunnlagsdata fra Geonorge.no:
+- Vektordata: GML-format eller format som er best egnet hvis GML ikke er tilgjengelig, se R110 Modellgrunnlag kapittel 2.1.7
+- Bildeinformasjon/rasterdata: Se aktuelle formater fra Geonorge, velg best egnede format til formålet
+
+*** Registrerte data:
+- Varierer med registreringsmetode og formål, se R110 Modellgrunnlag kapittel 3.
+ - Landmålingsdata: GML format iht. SOSI standard
+ - Skannerdata
+  - Punktskyer skal leveres på LAS-/LAZ-/LASF-format iht. LAS Spesification
+  - Konstruert terrengmodell og øvrige vektoriserte data skal leveres på originalformat og på GML-format iht. SOSI standard. 
+ - Øvrige registreringsmetoder: Se R110 Modellgrunnlag kapittel 3. 
+
+*** Prosjekterte data: 
+- For dokumentasjonstyper hvor det er laget spesifikasjoner i UML/XSD og det er programvarestøtte for å eksportere data til GML, bør prosjekterte data bestilles på GML-format. Se tabell her for oversikt over hvilke dokumentasjonstyper som har UML/XSD-spesifikasjon.  
+- Der det ikke finnes spesifikasjon i UML/XSD kan det fortsatt være hensiktsmessig å teste GML-eksport. 
+
+- IFC kan benyttes til å se på data/tverrfaglig koordinering, men det er ikke etablert funksjonalitet i programvare for å levere IFC-filer iht. UML-spesifikasjoner. Det anbefales ikke å bestille IFC som eneste åpne format. Hvis det bestilles IFC-filer må det spesifiseres hva IFC-filene skal brukes til og hvordan innholdet i filene skal struktureres iht. krav i håndbøkene. 
+- LandXML-format spesifiseres som åpent format for prosjekterte data, men har begrenset støtte for geometri og øvrige egenskapsdata.
+
+*** Stiknings- og maskinstyringsdata: Se håndbok R110 kapittel 5
+- I den grad det bestilles stiknings/maskinstyringsdata i konkurransegrunnlag, bør det spesifiseres LandXML. 
+
+*** Data til forvaltning, drift og vedlikehold, FDV-data: 
+- Forvaltning iht. Norge digitalt/Geodataloven: GML iht. krav i teknologisk rammeverk
+- Sluttdokumentasjon til lagring/arkivering og gjenbruk i Statens vegvesens FDV-systemer:
+ - Originalformat
+ - GML iht. VU53-spesifikasjoner
+ - Øvrige åpne formater som er bestilt i prosjektet
+
+Kommunikasjon/se på data tverrfaglig  i åpne viewere:
+- GML iht. VU53-spesifikasjoner
+- IFC
