@@ -55,7 +55,7 @@ Teknologisk rammeverk spesifiserer krav som sikrer teknologisk samvirke mellom l
 - Rammeverket eies av [[https://www.regjeringen.no/no/tema/plan-bygg-og-eiendom/kart/geodata/id2903023/][Kommunal- og distriktsdepartementet (KDD)]]
 - Rammeverket er forankret i [[https://www.geonorge.no/Geodataarbeid/Norge-digitalt/geografisk-infrastruktur/teknologisk-rammeverk/for-produkteiere-og-beslutningstakere/lover-forskrifter-og-overordnete-foringer/][Geodataloven og annet regelverk]]
 - Rammeverket bygger på internasjonale og nasjonale  [[https://www.geonorge.no/Geodataarbeid/Norge-digitalt/geografisk-infrastruktur/teknologisk-rammeverk/for-produkteiere-og-beslutningstakere/standarder/][standarder for informasjonsmodellering]]
-- Rammeverket 
+
 
 *** Hva er formålet med informasjonsmodellene?
 Informasjonsmodellene kan benyttes til følgende formål:
