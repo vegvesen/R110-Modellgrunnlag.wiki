@@ -99,6 +99,7 @@ Forutsetningen er at det finnes GML-eksport i programvare som benyttes til prosj
 Når det ikke finnes spesifikasjoner for innholdet i åpent format i UML-modell eller annet sted, kan man få levert et minimum av informasjon - typisk geometri og objektnavn. 
 Objektkodelista til V770 Modellgrunnlag kan brukes som minimumsspesifikasjon inntil videre.
 
+*** Anbefalinger om åpne formater.
 Velg åpent format som i størst grad støtter formålet med dataleveransen, dette er generelle anbefalinger:
 **** Grunnlagsdata
 - Vektordata: GML-format eller format som er best egnet hvis GML ikke er tilgjengelig, se R110 Modellgrunnlag kapittel 2.1.7
