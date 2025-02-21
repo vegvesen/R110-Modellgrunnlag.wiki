@@ -22,17 +22,17 @@
 ** Håndbok R110 Modellgrunnlag
 - Første versjon ble publisert våren 2023
 - R110 Modellgrunnlag revideres årlig
-- [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/R110-Modellgrunnlag][Her finner du R110]]
+- [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/R110-Modellgrunnlag][Her finner du R110 Modellgrunnlag]]
 - Håndbok R110 erstatter
   - [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071942][V770 Modellgrunnlag]]
   - [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071946][R700 Tegningsgrunnlag]]
 
 ** Informasjonsmodeller
-VU53 prosjektet undersøkte om informasjonsmodeller kunne bidra til å effektivisere vegprosjekter. 
+VU53 prosjektet skulle undersøke om informasjonsmodeller kunne bidra til å effektivisere vegprosjekter. 
 
 *** Teknologisk rammeverk
 - VU53 evaluerte ulike tilnærminger for informasjonsmodellering i inn- og utland.
-- Prosjektet besluttet å utarbeide informasjonsmodeller i henhold til [[https://www.geonorge.no/Geodataarbeid/Norge-digitalt/geografisk-infrastruktur/][rammeverket for geografisk infrastruktur]]. 
+- Prosjektet besluttet å utarbeide informasjonsmodeller i henhold til [[https://www.geonorge.no/Geodataarbeid/Norge-digitalt/geografisk-infrastruktur/][nasjonalt rammeverk for geografisk infrastruktur]]. 
 
 **** Hva er nasjonalt rammeverk for geografisk infrastruktur?
 For at geografisk informasjon skal flyte godt på nasjonalt nivå, må ulike teknologier fungere sammen. 
@@ -49,19 +49,20 @@ Informasjonsmodellene kan benyttes til følgende formål:
 - Kontroll av data kan automatiseres, datasett kontrolleres mot XSD-skjema.
 
 *** Metodikk
-- Det ble gjennomført tilbudskonkurranse for å hente inn rådgivere med kompetanse på informasjonsmodellering.
 - Prosjektet lagde skisser over hvilke objekttyper som skulle inngå i ulike grunnlags- og fagmodeller. 
 - Statens vegvesens håndbøker og SOSI fagområdestandarder ble brukt som kilder til objekt- og egenskapsdefinisjoner.
-- Rådgiver utarbeidet informasjonsmodeller med utgangspunkt i skissene og annen informasjon.
+- Det ble gjennomført tilbudskonkurranse for å hente inn rådgivere med kompetanse på informasjonsmodellering.
+ - Rambøll, Norkart og Arkitektum ble engasjert til oppdraget.
+- Rådgiverne utarbeidet informasjonsmodeller med utgangspunkt i skissene og annen informasjon.
 
 *** Erfaringer 
 - Da rådgiver var engasjert, ble det først gjennomført en pilot for å teste metodikken. 
 - I piloten ble informasjonsmodell for grunnlagsmodell Terreng og fagmodell Veg produsert i løpet av et par måneder. 
-- Erfaringene var positive, og VU53 anbefalte å utarbeide UML-modell for samtlige dokumentasjonstyper i R110 Modellgrunnlag.
+- Erfaringene var positive, og VU53 anbefalte for ledelsen å utarbeide UML-modell for samtlige dokumentasjonstyper i R110 Modellgrunnlag.
 
 *** Hva inngår i informasjonsmodellene til VU53?
 - Informasjonsmodellene består av: 
- - UML-modell: Diagrammer som viser objekttyper, relasjoner mellom objekttyper og egenskapsdata knyttet til objekttypene. 
+ - UML-modell: Diagrammer som viser objekttyper, relasjoner mellom objekttyper og egenskapsdata. 
  - XSD-skjema: Maskintolkbare versjoner av UML-modellene.
 
 
@@ -73,7 +74,6 @@ Informasjonsmodellene kan benyttes til følgende formål:
  - delmodeller
  - objektsamlinger
  - objekttyper
-- Komponenter beskrives med egenskapsdata.
 - Egenskapsdata til en komponent kan angis på flere måter: 
  - Kun én tillatt verdi
  - Kodelister - valg fra liste med tillatte verdier
@@ -84,25 +84,19 @@ Informasjonsmodellene kan benyttes til følgende formål:
 
 
 **** XSD-skjema
-- - [[https://en.wikipedia.org/wiki/XML_Schema_(W3C)][XSD]] står for XML Schema Definition og er en maskintolkbar versjon av UML-modellene.
+- [[https://en.wikipedia.org/wiki/XML_Schema_(W3C)][XSD]] står for XML Schema Definition og er en maskintolkbar versjon av UML-modellene.
 - UML-modellene er diagrammer som kan produseres og leses av mennesker. 
 - UML-diagrammene kan eksporteres til XSD-skjema.  
-- XSD-skjema har samme faglige innhold (objekttyper/egenskapskrav) som UML-modellene.
-- Informasjonen i XSD-skjemaet er på XML-format, og de er maskintolkbare. 
-- XSD-skjema definerer regler for hvordan et datasett skal leveres. 
-- XSD-skjema kan blant annet brukes av programvareutviklere til å etablere eksport av prosjekterte modeller fra prosjekteringssystemer til åpent format.
-- XSD-skjema kan også brukes til å kontrollere og validere dataleveranser på åpne formater. 
-- Kartverket har utviklet en [[https://validator.geonorge.no/][GML-validator]] som automatisk kontrollerer innholdet i GML-filer mot regler i XSD-skjema. 
+- XSD-skjema har samme faglige innhold, objekttyper/egenskapskrav, som UML-modellene.
+- Informasjonen i XSD-skjemaet er på XML-format. 
 - Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for oversikt over XSD-skjema som ble produsert i VU53-prosjektet.
 
 *** Praktisk bruk av informasjonsmodellene
 **** Etablere objektbiblioteker i programvare
-- XSD-skjema er en standardisert måte å beskrive informasjonskrav på som kan benyttes av programvareleverandører.
-- XSD-skjema for grunnlagsmodell Terreng inneholder definisjon av objekttyper og egenskaper Statens vegvesen ønsker levert for en terrengmodell.
-- For at det skal være enkelt å levere data i henhold til kravet, må objekttyper og egenskapsdata være tilgjengelig i programvare som brukes til produksjon av data.
-- Når det etableres objektbiblioteker i programvare, vil objektnavn og egenskapsdata kunne leveres på originalformat og på åpne formater.
-- Programvare har gjerne sine interne objektdefinisjoner, og det kan være ressurskrevende å etablere nye.
-- VU53 prosjektet fikk ikke finansiering til å gjennomføre testing/implementering i programvare.
+- XSD-skjema er en standardisert måte å beskrive informasjonskrav på som kan benyttes av programvareutviklere.
+- XSD-skjema for grunnlagsmodell Terreng inneholder f. eks definisjon av objekttyper og egenskaper Statens vegvesen ønsker levert for en terrengmodell.
+- For at det skal være enkelt for prosjekterende å levere data i henhold til kravet, må objekttyper og egenskapsdata være tilgjengelig i programvare som brukes til produksjon av grunnlagsmodell Terreng.
+- Hvis det etableres objektbiblioteker i programvare basert på XSD-skjema, vil objektnavn og egenskapsdata kunne leveres på originalformat og på åpne formater.
 
 **** Eksportere data til utvekslingsformater
 - En alternativ tilnærming til å etablere objektbiblioteker som beskrevet over, er bruk av konverteringstabeller ved eksport til åpent format. 
@@ -112,31 +106,32 @@ Informasjonsmodellene kan benyttes til følgende formål:
  - Eksempel: Tekstdokumenter eksportert til PDF er f. eks vanskeligere å redigere enn originalformatet.
 - Tilsvarende vil modeller på åpnet format gjerne ha begrenset gjenbruksverdi sammenlignet med originalformatet. 
 
+
+*** Programvare for stedfestet informasjon
+- 3D-modeller definert i R110 Modellgrunnlag består av objekter beskrevet med romlig geometri stedfestet i koordinatsystemer. 
+- Alle punkter som definerer objektets form har en x,y,z-koordinat som beskriver et punkt i den virkelige verden. 
+- De prosjekterte modellene kan benyttes til å: 
+ - Plassere objekter på riktig sted i terrenget med landmålingsutstyr
+ - Styre maskiner til å grave, borre mm på riktig sted og til riktig nivå i terrenget med maskinstyringsutstyr.
+ - Til å holde oversikt over objekter i kartløsninger eller modellbaserte drift- og forvaltningssystemer.
+ - Å finne igjen objekter i terrenget med GPS/landmålingsutstyr og annen teknologi.
+- For å se på og bruke stedfestet informasjon, benyttes spesialisert programvare. 
+- Det er avgjørende for effektiv prosjektgjennomføring at stedfestete data behandles i egnede systemer - ikke i dokumentbehandlingssystemer. 
+
+**** Støtte for XSD-skjema i programvare
+- Programvare har gjerne sine interne objektdefinisjoner, og det kan være ressurskrevende å etablere nye.
+- VU53 prosjektet fikk ikke finansiering til å gjennomføre testing/implementering av XSD-skjema i programvare.
+- Informasjonsmodellene utarbeidet i VU53-prosjektet er i liten grad tilgjengelig i programvare.
+
 **** GML-formatet
-- Tradisjonelt er geografisk informasjon beskrevet med 2D-geometri eller forenklet 3D-geometri. 
+- Tradisjonelt er geografisk informasjon beskrevet med geometrityper som punkt, linje, polygon og flate.
 - I UML-modellene til VU53 prosjektet, er det etablert støtte for romlig 3D-geometri.  
-- Det teknologiske rammeverket definerer blant andre formater, GML som åpent utvekslingsformat.  
-- I VU53-prosjektet ble det etablert noen eksempeldatasett på GML-format:
+- Det teknologiske rammeverket definerer, blant andre formater, GML som åpent utvekslingsformat.  
+- I VU53-prosjektet ble det etablert noen modelltyper på GML-format:
  - Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for GML-filer som kan vises i Focus GML-viewer (se "Programvare" under) eller importeres til prosjekteringsprogramvare som har importfunksjonalitet.
  - Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for GML-filer som kan vises i web-browser.
 
-
-*** Programvare for å vise- og kontrollere GML-filer
-- Prosjekterte 3D-modeller består av objekter beskrevet med romlig geometri stedfestet i koordinatsystemer. 
-- Alle punkter som definerer objektets form har en x,y,z-koordinat som beskriver et punkt i den virkelige verden. 
-- De prosjekterte modellene dermed kan benyttes til: 
- - Å plassere objekter, for eksempel en prefabrikert kum, på riktig sted i terrenget med landmålingsutstyr
- - Å styre maskiner til å grave, borre mm på riktig sted og til riktig nivå i terrenget med maskinstyringsutstyr.
-- For å se på og bruke stedfestet informasjon, benyttes spesialisert programvare. 
-- Det er avgjørende for effektiv prosjektgjennomføring at stedfestete data behandles i egnede systemer - ikke i dokumentbehandlingssystemer. 
-- I forvaltning av geografisk informasjon, er det tradisjonelt benyttet kart-geometri, typisk punkt, linje og flate.
-- I VU53 prosjektet fant vi ikke programvare som kunne vise romlig geometri på GML-format. 
-- VU53-prosjektet fikk i samarbeid med FOCUS Software (nå Sogelink) utviklet en gratis viewer for romlig GML-geometri. 
- - Klikk [[https://ba-nettverket.no/forst-ute-med-gratis-gml-viewer][her]] for info om Sogelink sin GML-viewer som ble lansert i mai 2023.
- - Klikk [[https://www.focus.no/produkter/focus-gml-viewer][her]] for lenke til Sogelink sin GML-viewer.
- - Klikk [[https://validator.geonorge.no/][her]] for Kartverkets GML-validator som kan kontrollere innhold i GML-filer mot XSD-skjema (maskinell kontroll).
-
-*** Eksport av GML til åpent format fra programvare
+**** Eksport av GML til åpent format fra programvare
 VU53 sitt informasjonsmodelleringsprosjekt bestod av 3 arbeidspakker:
 - Arbeidspakke 1: Teste konsepter og etablere UML-modeller/XSD-skjema for prototyping og konseptbevis. 
  - Erfaringene var positive, og prosjektet fortsatte med mål å etablere UML-modeller for samtlige dokumentasjonstyper definert i R110 Modellgrunnlag. 
@@ -147,7 +142,14 @@ VU53 sitt informasjonsmodelleringsprosjekt bestod av 3 arbeidspakker:
  - Ferdigstille arbeid med UML-modeller. 
 - Arbeidspakke 3 fikk ikke finansiering, så vi kom ikke i mål med den delen av arbeidet. 
 
-Noen firma har implementert støtte for GML-eksport basert på de XSD-skjema som ble utviklet i prosjektet. 
-Vi håper flere kan bidra slik at vi får flere praktiske eksempler på hvordan metodikken fungerer. 
-Programvareutviklere som ønsker å teste må gjerne ta kontakt. 
+
+
+**** Programvare for å vise- og kontrollere GML-filer
+- I forvaltning av geografisk informasjon benyttes gjerne geometrityper som punkt, linje og flate.
+- I VU53 prosjektet fant vi ikke programvare som kunne vise romlig geometri på GML-format. 
+- VU53-prosjektet fikk i samarbeid med Sogelink Focus Software utviklet en gratis viewer for romlig GML-geometri. 
+ - Klikk [[https://ba-nettverket.no/forst-ute-med-gratis-gml-viewer][her]] for info om Sogelink sin GML-viewer som ble lansert i mai 2023.
+ - Klikk [[https://www.focus.no/produkter/focus-gml-viewer][her]] for lenke til Sogelink sin GML-viewer.
+- Kartverket har utviklet en [[https://validator.geonorge.no/][GML-validator]] som automatisk kontrollerer innholdet i GML-filer mot regler i XSD-skjema, men den støtter ikke 3D-geometri. 
+
 
