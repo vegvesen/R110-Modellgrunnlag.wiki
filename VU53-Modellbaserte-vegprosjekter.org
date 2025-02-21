@@ -34,11 +34,18 @@ VU53 prosjektet undersøkte om informasjonsmodeller kunne bidra til å effektivi
 
 *** Metodikk
 - VU53 evaluerte ulike tilnærminger for informasjonsmodellering i inn- og utland.
- Prosjektet besluttet å utarbeide informasjonsmodeller i henhold til [[https://www.geonorge.no/Geodataarbeid/Norge-digitalt/geografisk-infrastruktur/][rammeverket for geografisk infrastruktur]]. 
-- Det ble gjennomført tilbudskonkurranse for å hente inn rådgivere med kompetanse på UML-modellering.
+- Prosjektet besluttet å utarbeide informasjonsmodeller i henhold til [[https://www.geonorge.no/Geodataarbeid/Norge-digitalt/geografisk-infrastruktur/][rammeverket for geografisk infrastruktur]]. 
+- Det ble gjennomført tilbudskonkurranse for å hente inn rådgivere med kompetanse på informasjonsmodellering.
 - Prosjektet lagde skisser over hvilke objekttyper som skulle inngå i ulike grunnlags- og fagmodeller. 
-- Statens vegvesens håndbøker og SOSI fagområdestandarder var kilder til objekt- og egenskapsdefinisjoner.
-- Rådgiver utarbeidet UML-modeller med utgangspunkt i skissene og annen informasjon.
+- Statens vegvesens håndbøker og SOSI fagområdestandarder ble brukt som kilder til objekt- og egenskapsdefinisjoner.
+- Rådgiver utarbeidet informasjonsmodeller med utgangspunkt i skissene og annen informasjon.
+
+*** Hva er nasjonalt rammeverk for geografisk infrastruktur?
+For at geografisk informasjon skal flyte godt på nasjonalt nivå, må ulike teknologier fungere sammen. 
+Teknologisk rammeverk spesifiserer krav som sikrer teknologisk samvirke mellom leverandørene.
+- Rammeverket eies av [[https://www.regjeringen.no/no/tema/plan-bygg-og-eiendom/kart/geodata/id2903023/][Kommunal- og distriktsdepartementet (KDD)]]
+- Rammeverket er forankret i [[https://www.geonorge.no/Geodataarbeid/Norge-digitalt/geografisk-infrastruktur/teknologisk-rammeverk/for-produkteiere-og-beslutningstakere/lover-forskrifter-og-overordnete-foringer/][Geodataloven og annet regelverk]]
+- Rammeverket bygger på internasjonale og nasjonale  [[https://www.geonorge.no/Geodataarbeid/Norge-digitalt/geografisk-infrastruktur/teknologisk-rammeverk/for-produkteiere-og-beslutningstakere/standarder/][standarder for informasjonsmodellering]]
 
 *** Erfaringer 
 - Da rådgiver var engasjert, ble det først gjennomført en pilot for å teste metodikken. 
@@ -50,13 +57,6 @@ VU53 prosjektet undersøkte om informasjonsmodeller kunne bidra til å effektivi
  - UML-modell: Diagrammer som viser objekttyper, relasjoner mellom objekttyper og egenskapsdata knyttet til objekttypene. 
  - XSD-skjema: Maskintolkbare versjoner av UML-modellene.
 
-*** Hva er nasjonalt rammeverk for geografisk infrastruktur?
-For at geografisk informasjon skal flyte godt på nasjonalt nivå, må ulike teknologier fungere sammen. 
-Teknologisk rammeverk spesifiserer krav som sikrer teknologisk samvirke mellom leverandørene.
-- Rammeverket eies av [[https://www.regjeringen.no/no/tema/plan-bygg-og-eiendom/kart/geodata/id2903023/][Kommunal- og distriktsdepartementet (KDD)]]
-- Rammeverket er forankret i [[https://www.geonorge.no/Geodataarbeid/Norge-digitalt/geografisk-infrastruktur/teknologisk-rammeverk/for-produkteiere-og-beslutningstakere/lover-forskrifter-og-overordnete-foringer/][Geodataloven og annet regelverk]]
-- Rammeverket bygger på internasjonale og nasjonale  [[https://www.geonorge.no/Geodataarbeid/Norge-digitalt/geografisk-infrastruktur/teknologisk-rammeverk/for-produkteiere-og-beslutningstakere/standarder/][standarder for informasjonsmodellering]]
-
 
 *** Hva er formålet med informasjonsmodellene?
 Informasjonsmodellene kan benyttes til følgende formål:
@@ -66,8 +66,9 @@ Informasjonsmodellene kan benyttes til følgende formål:
 - Kontroll av data kan automatiseres, datasett kontrolleres mot XSD-skjema.
 
 *** UML-modeller 
+- [[https://en.wikipedia.org/wiki/Unified_Modeling_Language][UML]] står for Unified Modelling Language og benyttes til å modellere informasjon og datasystemer.
 - I VU53 prosjektet ble det besluttet å laget én UML-modell for hver dokumentasjonstype definert i R110 Modellgrunlag.
-- En alternativ tilnærming ville ha vært å etablere en stor UML-modell som skulle dekke alle dokumentasjonstyper i R110 Modellgrunnlag. 
+- En alternativ tilnærming ville ha vært å etablere en felles UML-modell som skulle dekke alle dokumentasjonstyper i R110 Modellgrunnlag. 
 - UML-modellene inneholder komponenter definert i R110 Modellgrunnlag kap. 1.1.3: 
  - delmodeller
  - objektsamlinger
@@ -79,11 +80,11 @@ Informasjonsmodellene kan benyttes til følgende formål:
  - Arv fra andre komponenter
  - Fritekst
 - Relasjoner mellom komponenter modelleres, det muliggjør en hierarkisk beskrivelse og arv av egenskaper.
+- Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for oversikt over UML-modeller som ble produsert i VU53-prosjektet.
 
-- Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for UML-modeller på html-format som ble produsert i VU53-prosjektet. Html-modellene er statiske og benyttes til å se på innholdet i UML-modellene. 
-- UML-modellene er også tilgjengelige i [[https://sosi.geonorge.no/veiledere/installasjonsveileder/index.html][SOSI Modellregister]]. Disse kan editeres og benyttes til å produsere XSD-skjema mm.
 
 *** XSD-skjema
+
 - er, til forskjell fra håndbøkene, maskintolkbare, og kan f. eks brukes til å etablere objektbiblioteker i prosjekteringsprogramvare. 
 - er utviklet i tråd med nasjonalt teknologisk rammeverk for geografisk informasjon. 
 - er utviklet
@@ -92,7 +93,14 @@ Informasjonsmodellene kan benyttes til følgende formål:
 
 
 *** XSD-skjema
-UML-modellene er diagrammer som kan produseres og leses av mennesker. UML-diagrammene kan automatisk oversettes til XSD-skjema.  XSD-skjema har samme faglige innhold (objekttyper/egenskapskrav) som UML-modellene, og informasjonene er strukturert på en standardisert form og er maskintolkbar. XSD-skjema definerer regler for hvordan et datasett skal leveres. XSD-skjema kan blant annet brukes av programvareutviklere til å etablere eksport av prosjekterte modeller fra prosjekteringssystemer til åpent format, slik at de prosjekterte objektene får navn og egneskapsdata i henhold til XSD-skjema. XSD-skjema kan også brukes til å kontrollere og validere dataleveranser på åpne formater. 
+- - [[https://en.wikipedia.org/wiki/XML_Schema_(W3C)][XSD]] står for XML Schema Definition og er en maskintolkbar versjon av UML-modellene.
+- UML-modellene er diagrammer som kan produseres og leses av mennesker. 
+- UML-diagrammene kan eksporteres til XSD-skjema.  
+- XSD-skjema har samme faglige innhold (objekttyper/egenskapskrav) som UML-modellene.
+- Informasjonen i XSD-skjemaet er på XML-format, og de er maskintolkbare. 
+- XSD-skjema definerer regler for hvordan et datasett skal leveres. 
+- XSD-skjema kan blant annet brukes av programvareutviklere til å etablere eksport av prosjekterte modeller fra prosjekteringssystemer til åpent format.
+- XSD-skjema kan også brukes til å kontrollere og validere dataleveranser på åpne formater. 
 - Kartverket har utviklet en [[https://validator.geonorge.no/][GML-validator]] som automatisk kontrollerer innholdet i GML-filer mot regler i XSD-skjema. 
 - Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for oversikt over XSD-skjema som ble produsert i VU53-prosjektet.
 
@@ -127,4 +135,7 @@ Programvareutviklere som ønsker å teste må gjerne ta kontakt.
 Tabellen [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] viser hvilke av dokumentasjonstypene  i R110 Modellgrunnlag det er utviklet UML-modell, XSD-skjema eller GML-testfiler for. 
 Det er tatt med skisser med utkast til hva som var tenkt modellert i tillegg, disse kan brukes som veiledning til hvilke objekttyper og (i noen tilfeller) egenskapsdata de aktuelle modellene kan inneholde når det ikke finnes UML-modell. 
 Til sist er det tatt med oversikt over fellesmoduler som ble utviklet i prosjektet. Typisk for disse er at de gjenbrukes/refereres til i flere av UML-modellene. 
+
+- Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for UML-modeller på html-format som ble produsert i VU53-prosjektet. Html-modellene er statiske og benyttes til å se på innholdet i UML-modellene. 
+- UML-modellene er også tilgjengelige i [[https://sosi.geonorge.no/veiledere/installasjonsveileder/index.html][SOSI Modellregister]]. Disse kan editeres og benyttes til å produsere XSD-skjema mm.
 
