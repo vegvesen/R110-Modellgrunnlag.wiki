@@ -122,28 +122,24 @@ Informasjonsmodellene kan benyttes til følgende formål:
 - For å se på og bruke stedfestet informasjon, benyttes spesialisert programvare. 
 - Det er avgjørende for effektiv prosjektgjennomføring at stedfestete data behandles i egnede systemer - ikke i dokumentbehandlingssystemer. 
 
-**** Støtte for XSD-skjema i programvare
-- Programvare har gjerne sine interne objektdefinisjoner, og det kan være ressurskrevende å etablere nye.
-- VU53 prosjektet fikk ikke finansiering til å gjennomføre testing/implementering av XSD-skjema i programvare.
-- Informasjonsmodellene utarbeidet i VU53-prosjektet er i liten grad tilgjengelig i programvare.
-
+**** Støtte for VU53 sine informasjonsmodeller i programvare
+VU53 sitt informasjonsmodelleringsprosjekt bestod av 3 arbeidspakker:
+- Arbeidspakke 1: Teste konsepter og etablere UML-modeller/XSD-skjema for prototyping og konseptbevis. 
+- Arbeidspakke 2: Leverte UML- og XSD for et større utvalg dokumentasjonstyper. 
+- Arbeidspakke 3 hadde som mål: 
+ - Å teste/implementere/tilrettelegge for bruk av UML/XSD/GML i prosjekteringsprogramvare
+ - Ferdigstille arbeid med UML-modeller. 
+- Arbeidspakke 1 og 2 ble levert i henhold til plan, tid og budsjett, men arbeidspakke 3 fikk ikke finansiering. 
+- Implementering av informasjonsmodeller i programvare har gått trått:
+ - Programvare har interne objektdefinisjoner.
+ - Det kan være ressurskrevende å etablere nye, selv om det finnes XSD-skjema med definisjoner.
+ - Informasjonsmodellene utarbeidet i VU53-prosjektet er i liten grad tilgjengelig i programvare.
 
 *** Åpne formater
 - Det teknologiske rammeverket definerer, blant andre formater, GML som åpent utvekslingsformat.  
 - I VU53-prosjektet ble det etablert noen modelltyper på GML-format:
  - Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for GML-filer som kan vises i Focus GML-viewer (se "Programvare" under) eller importeres til prosjekteringsprogramvare som har importfunksjonalitet.
  - Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for GML-filer som kan vises i web-browser.
-
-**** Eksport av GML til åpent format fra programvare
-VU53 sitt informasjonsmodelleringsprosjekt bestod av 3 arbeidspakker:
-- Arbeidspakke 1: Teste konsepter og etablere UML-modeller/XSD-skjema for prototyping og konseptbevis. 
- - Erfaringene var positive, og prosjektet fortsatte med mål å etablere UML-modeller for samtlige dokumentasjonstyper definert i R110 Modellgrunnlag. 
-- Arbeidspakke 2: Pågikk høsten 2022, da ble det levert UML- og XSD for et større utvalg dokumentasjonstyper. 
-- Arbeidspakke 1 og 2 ble levert i henhold til plan, tid og budsjett. 
-- Arbeidspakke 3 hadde som mål: 
- - Å teste/implementere/tilrettelegge for bruk av UML/XSD/GML i prosjekteringsprogramvare
- - Ferdigstille arbeid med UML-modeller. 
-- Arbeidspakke 3 fikk ikke finansiering, så vi kom ikke i mål med den delen av arbeidet. 
 
 **** Programvare for å vise- og kontrollere GML-filer
 - Tradisjonelt er geografisk informasjon beskrevet med geometrityper som punkt, linje, polygon og flate.
@@ -153,5 +149,3 @@ VU53 sitt informasjonsmodelleringsprosjekt bestod av 3 arbeidspakker:
  - Klikk [[https://ba-nettverket.no/forst-ute-med-gratis-gml-viewer][her]] for info om Sogelink sin GML-viewer som ble lansert i mai 2023.
  - Klikk [[https://www.focus.no/produkter/focus-gml-viewer][her]] for lenke til Sogelink sin GML-viewer.
 - Kartverket har utviklet en [[https://validator.geonorge.no/][GML-validator]] som automatisk kontrollerer innholdet i GML-filer mot regler i XSD-skjema, men den støtter ikke 3D-geometri. 
-
-
