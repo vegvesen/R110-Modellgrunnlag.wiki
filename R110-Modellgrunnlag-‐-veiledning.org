@@ -12,8 +12,8 @@ I pågående prosjekter, der det er beskrevet i kontrakt at V770 Modellgrunnlag 
 - For prosjekter som har pågått en stund og har prosjektert dokumentasjon som det vil kreve merarbeid å endre, kan det være hensiktsmessig å fortsette med V770 og R700. 
 - Det er Statens vegvesen ved prosjektleder som avgjør om pågående prosjekter skal ta i bruk R110 Modellgrunnlag istedenfor V770 og R700.
 
-[[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071942][V770 Modellgrunnlag]]
-[[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071946][R700 Tegningsgrunnlag]]
+- [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071942][V770 Modellgrunnlag]]
+- [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071946][R700 Tegningsgrunnlag]]
     
 * Maler og vedlegg til V770?
 Maler og vedlegg til V770 finner du [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/V770-Modellgrunnlag-%E2%80%90-maler-og-vedlegg][her]].
@@ -32,7 +32,7 @@ Unngå parallell prosjektering av modeller og  tegningshefte iht. R700 Tegningsg
 Tegninger kan like gjerne kan produseres som  skjermskudd eller utskrift fra en modell, så lenge informasjonsbehovet ivaretas.
 
 * Tegningsbokstaver i filnavn?
-Navngiving av filer beskrives i kapittel 1.10
+Navngiving av filer beskrives i R110 Modellgrunnlag kapittel 1.10
 Tegningsbokstaver skal ikke brukes i filnavn. 
 I konkurransegrunnlag/kontrakt skal fullt navn på dokumentasjonstypen (modelltypen) benyttes for å unngå usikkerhet om hva som skal leveres. 
 For å forkorte filnavn kan kapittelnummer til dokumentasjonstypen benyttes istedenfor navnet: 
@@ -66,20 +66,13 @@ At et format er åpent betyr:
 Åpne formater blir brukt til utveksling av informasjon mellom ulik programvare og til arkivering/forvaltning. 
 Det varierer hvor mye informasjon fra originalformater som kan lagres på åpne formater, derfor skal alle dokumentasjonstyper bestilles på originalformatet i tillegg.
 
-For at dokumentasjon skal kunne leveres på åpne formater i henhold til SVV sitt regelverk, må det utarbeides kravspesifikasjoner til innholdet i de åpne formatene. 
-Det innebærer blant annet å definere objektnavn, egenskapsdata  mm på en standardisert måte.
+For at dokumentasjon skal kunne leveres på åpne formater i henhold til SVV sitt regelverk, må det utarbeides kravspesifikasjoner til innholdet i de åpne formatene. Det innebærer blant annet å definere objektnavn, egenskapsdata  mm på en standardisert måte.
 
-I VU53-prosjektet ble det utarbeidet spesifikasjoner for noen dokumentasjonstyper i modelleringsspråket UML. 
+I VU53-prosjektet ble det utarbeidet [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/VU53-Modellbaserte-vegprosjekter#informasjonsmodeller][informasjonsmodeller]] for noen dokumentasjonstyper i modelleringsspråket UML. 
 Basert på disse spesifikasjonene kan data eksporteres fra originalformater til GML-format med  standardiserte objektnavn og egenskapsdata. 
-Få programvarer har støtte for eksport til GML-format høsten 2023, men flere leverandører jobber med GML-eksport i henhold til VU53-spesifikasjonene.
-Når eksport er på plass for en dokumentasjonstype, kan Statens vegvesen stille krav om dataleveranser på GML-format iht. VU53-spesifikasjonene for den dokumentasjonstypen.
-
 For dokumentasjonstyper som manlger spesifikasjon, vil det ikke være mulig å levere all informasjon i henhold til krav i SVV sitt regelverk på åpent format. 
 
 En typisk minimumsleveranse på åpent format er objektnavn og geometribeskrivelse.  
-GML-filer levert i henhold til VU53 sine spesifikasjoner kan åpnes i de fleste programvarer som benyttes til prosjektering. 
-
-De kan også åpnes i Focus Software sin gratis viewer. 
 
 *** Krav til åpent format?
 Krav til åpent format spesifiseres i prosjektets konkurransegrunnlag og kontrakt. 
