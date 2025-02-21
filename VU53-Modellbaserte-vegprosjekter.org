@@ -118,10 +118,9 @@ Informasjonsmodellene kan benyttes til følgende formål:
 - Tradisjonelt er geografisk informasjon beskrevet med 2D-geometri eller forenklet 3D-geometri. 
 - I UML-modellene til VU53 prosjektet, er det etablert støtte for romlig 3D-geometri.  
 - Det teknologiske rammeverket definerer blant andre formater, GML som åpent utvekslingsformat.  
-
-I VU53-prosjektet ble det etablert noen eksempeldatasett på GML-format:
-- Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for GML-filer som kan vises i Focus GML-viewer (se "Programvare" under) eller importeres til prosjekteringsprogramvare som har importfunksjonalitet.
-- Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for GML-filer som kan vises i web-browser.
+- I VU53-prosjektet ble det etablert noen eksempeldatasett på GML-format:
+ - Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for GML-filer som kan vises i Focus GML-viewer (se "Programvare" under) eller importeres til prosjekteringsprogramvare som har importfunksjonalitet.
+ - Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for GML-filer som kan vises i web-browser.
 
 
 *** Programvare for å vise- og kontrollere GML-filer
@@ -135,11 +134,9 @@ I VU53-prosjektet ble det etablert noen eksempeldatasett på GML-format:
 - I forvaltning av geografisk informasjon, er det tradisjonelt benyttet kart-geometri, typisk punkt, linje og flate.
 - I VU53 prosjektet fant vi ikke programvare som kunne vise romlig geometri på GML-format. 
 - VU53-prosjektet fikk i samarbeid med FOCUS Software (nå Sogelink) utviklet en gratis viewer for romlig GML-geometri. 
-
-
-- Klikk [[https://ba-nettverket.no/forst-ute-med-gratis-gml-viewer][her]] for info om Sogelink sin GML-viewer som ble lansert i mai 2023.
-- Klikk [[https://www.focus.no/produkter/focus-gml-viewer][her]] for lenke til Sogelink sin GML-viewer.
-- Klikk [[https://validator.geonorge.no/][her]] for Kartverkets GML-validator som kan kontrollere innhold i GML-filer mot XSD-skjema (maskinell kontroll).
+ - Klikk [[https://ba-nettverket.no/forst-ute-med-gratis-gml-viewer][her]] for info om Sogelink sin GML-viewer som ble lansert i mai 2023.
+ - Klikk [[https://www.focus.no/produkter/focus-gml-viewer][her]] for lenke til Sogelink sin GML-viewer.
+ - Klikk [[https://validator.geonorge.no/][her]] for Kartverkets GML-validator som kan kontrollere innhold i GML-filer mot XSD-skjema (maskinell kontroll).
 
 *** Eksport av GML til åpent format fra programvare
 - VU53 sitt informasjonsmodelleringsprosjekt bestod av 3 arbeidspakker. 
