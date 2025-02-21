@@ -139,15 +139,15 @@ Informasjonsmodellene kan benyttes til følgende formål:
  - Klikk [[https://validator.geonorge.no/][her]] for Kartverkets GML-validator som kan kontrollere innhold i GML-filer mot XSD-skjema (maskinell kontroll).
 
 *** Eksport av GML til åpent format fra programvare
-- VU53 sitt informasjonsmodelleringsprosjekt bestod av 3 arbeidspakker. 
-- Arbeidspakke 1 gikk i hovedsak ut på å teste konsepter og etablere UML-modeller/XSD-skjema for prototyping og konseptbevis. 
+VU53 sitt informasjonsmodelleringsprosjekt bestod av 3 arbeidspakker:
+- Arbeidspakke 1: Teste konsepter og etablere UML-modeller/XSD-skjema for prototyping og konseptbevis. 
  - Erfaringene var positive, og prosjektet fortsatte med mål å etablere UML-modeller for samtlige dokumentasjonstyper definert i R110 Modellgrunnlag. 
-- Arbeidspakke 2 pågikk høsten 2022, da ble det levert UML- og XSD for et større utvalg dokumentasjonstyper. 
+- Arbeidspakke 2: Pågikk høsten 2022, da ble det levert UML- og XSD for et større utvalg dokumentasjonstyper. 
 - Arbeidspakke 1 og 2 ble levert i henhold til plan, tid og budsjett. 
--Arbeidspakke 3 hadde som mål: 
+- Arbeidspakke 3 hadde som mål: 
  - Å teste/implementere/tilrettelegge for bruk av UML/XSD/GML i prosjekteringsprogramvare
  - Ferdigstille arbeid med UML-modeller. 
- - Arbeidspakke 3 fikk ikke finansiering, så vi kom ikke i mål med den delen av arbeidet. 
+- Arbeidspakke 3 fikk ikke finansiering, så vi kom ikke i mål med den delen av arbeidet. 
 
 Noen firma har implementert støtte for GML-eksport basert på de XSD-skjema som ble utviklet i prosjektet. 
 Vi håper flere kan bidra slik at vi får flere praktiske eksempler på hvordan metodikken fungerer. 
