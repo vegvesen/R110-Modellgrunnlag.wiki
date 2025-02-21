@@ -58,24 +58,39 @@ Teknologisk rammeverk spesifiserer krav som sikrer teknologisk samvirke mellom l
 - Rammeverket 
 
 *** Hva er formålet med informasjonsmodellene?
-- Informasjonsmodellene kan benyttes til følgende formål:
- - Bestilling av data: Informasjonsmodellen definerer hva som skal produseres og leveres.
- - Etablere objektdefinisjoner i programvare, det effektiviserer prosjekteringen.
- - Kontroll av data kan automatiseres, datasett kontrolleres mot XSD-skjema.
- - Informasjonsmodellene muliggjør dataleveranser av 3D-modeller på åpent format med standardiserte objektnavn og egenskapsdata. 
+Informasjonsmodellene kan benyttes til følgende formål:
+- Bestilling av data: Informasjonsmodellen definerer hva som skal produseres og leveres.
+- Etablere objektdefinisjoner i programvare, det effektiviserer prosjekteringen.
+- Kontroll av data kan automatiseres, datasett kontrolleres mot XSD-skjema.
+- Informasjonsmodellene muliggjør dataleveranser av 3D-modeller på åpent format med standardiserte objektnavn og egenskapsdata. 
 
 
 *** UML-modeller 
-UML-modellene: 
-- definerer objekttyper med egenskapskrav i diagrammer. 
-- definerer relasjoner mellom objekttyper, det muliggjør en hierarkisk beskrivelse med arv av egenskaper.
+- I VU53 prosjektet ble UML-modellene utviklet for avgrensede fagdomener. 
+- Hver dokumentasjonstype i R110 Modellgrunnlag skal ha en egen UML-modell. 
+- En alternativ tilnærming ville ha vært å etablere en stor UML-modell som skulle dekke alle dokumentasjonstyper i R110 Modellgrunnlag. 
+- UML-modellene inneholder komponenter definert i R110 Modellgrunnlag kap. 1.1.3: 
+ - delmodeller
+ - objektsamlinger
+ - objekttyper
+- Komponenter beskrives med egenskapsdata.
+- Relasjoner mellom komponenter modelleres, det muliggjør en hierarkisk beskrivelse og arv av egenskaper.
+- Egenskapsdata til en komponent kan angis på flere måter: 
+ - Kun én tillatt verdi
+ - Kodelister - valg fra liste med tillatte verdier
+ - Arv fra andre komponenter
+ - Fritekst
+
+- Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for UML-modeller på html-format som ble produsert i VU53-prosjektet. Html-modellene er statiske og benyttes til å se på innholdet i UML-modellene. 
+- UML-modellene er også tilgjengelige i [[https://sosi.geonorge.no/veiledere/installasjonsveileder/index.html][SOSI Modellregister]]. Disse kan editeres og benyttes til å produsere XSD-skjema mm.
+
+*** XSD-skjema
 - er, til forskjell fra håndbøkene, maskintolkbare, og kan f. eks brukes til å etablere objektbiblioteker i prosjekteringsprogramvare. 
 - er utviklet i tråd med nasjonalt teknologisk rammeverk for geografisk informasjon. 
 - er utviklet
 
 
-- Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for UML-modeller på html-format som ble produsert i VU53-prosjektet. Html-modellene er statiske og benyttes til å se på innholdet i UML-modellene. 
-- UML-modellene er også tilgjengelige i [[https://sosi.geonorge.no/veiledere/installasjonsveileder/index.html][SOSI Modellregister]]. Disse kan editeres og benyttes til å produsere XSD-skjema mm.
+
 
 *** XSD-skjema
 UML-modellene er diagrammer som kan produseres og leses av mennesker. UML-diagrammene kan automatisk oversettes til XSD-skjema.  XSD-skjema har samme faglige innhold (objekttyper/egenskapskrav) som UML-modellene, og informasjonene er strukturert på en standardisert form og er maskintolkbar. XSD-skjema definerer regler for hvordan et datasett skal leveres. XSD-skjema kan blant annet brukes av programvareutviklere til å etablere eksport av prosjekterte modeller fra prosjekteringssystemer til åpent format, slik at de prosjekterte objektene får navn og egneskapsdata i henhold til XSD-skjema. XSD-skjema kan også brukes til å kontrollere og validere dataleveranser på åpne formater. 
