@@ -66,20 +66,19 @@ Informasjonsmodellene kan benyttes til følgende formål:
 
 
 *** UML-modeller 
-- I VU53 prosjektet ble UML-modellene utviklet for avgrensede fagdomener. 
-- Hver dokumentasjonstype i R110 Modellgrunnlag skal ha en egen UML-modell. 
+- I VU53 prosjektet ble det besluttet å laget én UML-modell for hver dokumentasjonstype definert i R110 Modellgrunlag.
 - En alternativ tilnærming ville ha vært å etablere en stor UML-modell som skulle dekke alle dokumentasjonstyper i R110 Modellgrunnlag. 
 - UML-modellene inneholder komponenter definert i R110 Modellgrunnlag kap. 1.1.3: 
  - delmodeller
  - objektsamlinger
  - objekttyper
 - Komponenter beskrives med egenskapsdata.
-- Relasjoner mellom komponenter modelleres, det muliggjør en hierarkisk beskrivelse og arv av egenskaper.
 - Egenskapsdata til en komponent kan angis på flere måter: 
  - Kun én tillatt verdi
  - Kodelister - valg fra liste med tillatte verdier
  - Arv fra andre komponenter
  - Fritekst
+- Relasjoner mellom komponenter modelleres, det muliggjør en hierarkisk beskrivelse og arv av egenskaper.
 
 - Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for UML-modeller på html-format som ble produsert i VU53-prosjektet. Html-modellene er statiske og benyttes til å se på innholdet i UML-modellene. 
 - UML-modellene er også tilgjengelige i [[https://sosi.geonorge.no/veiledere/installasjonsveileder/index.html][SOSI Modellregister]]. Disse kan editeres og benyttes til å produsere XSD-skjema mm.
