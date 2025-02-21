@@ -123,9 +123,8 @@ Informasjonsmodellene kan benyttes til følgende formål:
 - VU53 prosjektet fikk ikke finansiering til å gjennomføre testing/implementering av XSD-skjema i programvare.
 - Informasjonsmodellene utarbeidet i VU53-prosjektet er i liten grad tilgjengelig i programvare.
 
-**** GML-formatet
-- Tradisjonelt er geografisk informasjon beskrevet med geometrityper som punkt, linje, polygon og flate.
-- I UML-modellene til VU53 prosjektet, er det etablert støtte for romlig 3D-geometri.  
+
+*** Åpne formater
 - Det teknologiske rammeverket definerer, blant andre formater, GML som åpent utvekslingsformat.  
 - I VU53-prosjektet ble det etablert noen modelltyper på GML-format:
  - Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for GML-filer som kan vises i Focus GML-viewer (se "Programvare" under) eller importeres til prosjekteringsprogramvare som har importfunksjonalitet.
@@ -142,10 +141,9 @@ VU53 sitt informasjonsmodelleringsprosjekt bestod av 3 arbeidspakker:
  - Ferdigstille arbeid med UML-modeller. 
 - Arbeidspakke 3 fikk ikke finansiering, så vi kom ikke i mål med den delen av arbeidet. 
 
-
-
 **** Programvare for å vise- og kontrollere GML-filer
-- I forvaltning av geografisk informasjon benyttes gjerne geometrityper som punkt, linje og flate.
+- Tradisjonelt er geografisk informasjon beskrevet med geometrityper som punkt, linje, polygon og flate.
+- I UML-modellene til VU53 prosjektet, er det etablert støtte for romlig 3D-geometri.  
 - I VU53 prosjektet fant vi ikke programvare som kunne vise romlig geometri på GML-format. 
 - VU53-prosjektet fikk i samarbeid med Sogelink Focus Software utviklet en gratis viewer for romlig GML-geometri. 
  - Klikk [[https://ba-nettverket.no/forst-ute-med-gratis-gml-viewer][her]] for info om Sogelink sin GML-viewer som ble lansert i mai 2023.
