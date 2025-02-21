@@ -15,9 +15,10 @@
 - Etablere opplæring i modellbasert arbeidsmetode
 
 ** Organisering
-Prosjektet inngår i en pakke med virksomhetsutviklingstiltak som har blitt prioritert av ledelsen i Statens vegvesen.
-Prosjeket ble startet i Vegdirektoratet i 2018 og ble flyttet til Utbyggingsavdelingen i 2019 etter at Statens vegvesen ble omorganisert.
-Prosjektet ble avsluttet i 2022.
+- VU53 var del av en pakke med virksomhetsutviklingstiltak som ble prioritert av ledelsen i Statens vegvesen.
+- Prosjeket ble startet i Vegdirektoratet i 2019.
+- Prosjektet ble flyttet til Utbyggingsavdelingen ved årsskiftet 2019/2020 da Statens vegvesen ble omorganisert.
+- Prosjektet ble avsluttet i 2022.
 
 * Resultater
 ** Håndbok R110 Modellgrunnlag
