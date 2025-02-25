@@ -136,7 +136,7 @@
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_regelverk][R110 Regelverk]]
 - Info: Oversikt over relevant regelverk på regneark-format. NB: Utdatert innhold og lenker, skal oppdateres. 
 
-** Prosjektbestilling
+** Mal for prosjektbestilling
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_bestilling-dokumentasjon][R110 mal for prosjektbestilling]]
 - Info: Generelle krav til dokumentasjon og tabeller med oversikt over dokumentasjonstyper som kan bestilles. 
-  Kan settes inn i konkurransegrunnlag eller brukes ved bestilling av prosjekteringsoppdrag internt i vegvesenet.
+  Kan settes inn i konkurransegrunnlag som ikke er oppdatert iht. R110 Modellgrunnlag eller brukes ved bestilling av prosjekteringsoppdrag internt i vegvesenet.
