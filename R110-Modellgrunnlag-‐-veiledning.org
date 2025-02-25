@@ -109,7 +109,7 @@ Velg åpent format som i størst grad støtter formålet med dataleveransen, det
  - Øvrige registreringsmetoder: Se R110 Modellgrunnlag kapittel 3. 
 
 **** Prosjekterte data 
-- For dokumentasjonstyper hvor det er laget spesifikasjoner i UML/XSD og det er programvarestøtte for å eksportere data til GML, bør prosjekterte data bestilles på GML-format. Se tabell her for oversikt over hvilke dokumentasjonstyper som har UML/XSD-spesifikasjon.  
+- For dokumentasjonstyper hvor det er laget spesifikasjoner i UML/XSD og det er programvarestøtte for å eksportere data til GML, bør prosjekterte data bestilles på GML-format. Se tabell [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/R110-Modellgrunnlag-%E2%80%90-maler-og-vedlegg#informasjonsmodeller][her]] for oversikt over hvilke dokumentasjonstyper som har UML/XSD-spesifikasjon.  
 - Der det ikke finnes spesifikasjon i UML/XSD kan det fortsatt være hensiktsmessig å teste GML-eksport. 
 
 - IFC kan benyttes til å se på data/tverrfaglig koordinering, men det er ikke etablert funksjonalitet i programvare for å levere IFC-filer iht. UML-spesifikasjoner. Det anbefales ikke å bestille IFC som eneste åpne format. Hvis det bestilles IFC-filer må det spesifiseres hva IFC-filene skal brukes til og hvordan innholdet i filene skal struktureres iht. krav i håndbøkene. 
