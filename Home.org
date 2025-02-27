@@ -20,7 +20,7 @@ Du kan laste ned datafiler fra siden "<> Code" til din PC:
 
 - Klikk på filen. 
 
-- Du får da opp en knapperad tilsvarende til høyre på bildet under. . 
+- Du får da opp en knapperad tilsvarende til høyre på bildet under.  
 
 [[https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/github_adm/images/nedlasting.png]]
 
