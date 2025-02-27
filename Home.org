@@ -16,6 +16,7 @@ Du kan navigere direkte i mappestrukturen istedenfor i menyen på Wiki-siden.
 * Nedlasting
 Du kan laste ned datafiler fra siden "<> Code" til din PC. 
 Naviger til mappen med filen du vil laste ned på siden "<> Code" eller i menyen "Pages" fra Wiki-siden. 
+
 Klikk på filen. 
 
 Du får da opp en knapperad tilsvarende til høyre på bildet under. . 
