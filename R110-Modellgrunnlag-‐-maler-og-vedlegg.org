@@ -4,11 +4,11 @@
 
 ** Fagdomener 
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_fagdomener][R110 Fagdomener]]
-- Info: Oversikt over fagdomener med forslag til ansvarsfordeling for dokumentasjonstyper. På regneark-format (.odt). 
+- Info: Oversikt over fagdomener med forslag til ansvarsfordeling for dokumentasjonstyper. På regneark-format (.ods). 
  
 ** Grunnlagsdata
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_grunnlagsdata][R110 Grunnlagsdata]]
-- Info: Liste over grunnlagsdatasett som kan benyttes ved prosjektering av grunnlagsmodeller. 
+- Info: Liste over grunnlagsdatasett som kan benyttes ved prosjektering av grunnlagsmodeller. På regneark-format (.ods).
 
 ** Informasjonsmodeller
 - Klikk lenker i lista under for data.
@@ -129,11 +129,11 @@
 
 ** Objektkodeliste 
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_objektkodeliste][Objektkodeliste]]
-- Info: Objekttyper som kan inngå i grunnlags- og fagmodeller. Foreløpig kun utarbeidet for modelltyper hvor det finnes UML-modell. Regneark-format (.odt). 
+- Info: Objekttyper som kan inngå i grunnlags- og fagmodeller. Foreløpig kun utarbeidet for modelltyper hvor det finnes UML-modell. På regneark-format (.ods).
 
 ** Prosjektinformasjon 
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_prosjektinformasjon][Prosjektinformasjon]]
-- Info: Brukes til å holde oversikt over dokumentasjon som inngår i en prosjektfase. Regneark-format (.odt). 
+- Info: Brukes til å holde oversikt over dokumentasjon som inngår i en prosjektfase. På regneark-format (.ods).
 
 ** Regelverk
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_regelverk][R110 Regelverk]]
