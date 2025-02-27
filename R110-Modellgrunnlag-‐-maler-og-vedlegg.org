@@ -131,6 +131,9 @@
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_objektkodeliste][Objektkodeliste]]
 - Info: Objekttyper som kan inngå i grunnlags- og fagmodeller. Foreløpig kun utarbeidet for modelltyper hvor det finnes UML-modell. Regneark-format (.odt). 
 
+** Prosjektinformasjon 
+- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_prosjektinformasjon][Prosjektinformasjon]]
+- Info: Brukes til å holde oversikt over dokumentasjon som inngår i en prosjektfase. Regneark-format (.odt). 
 
 ** Regelverk
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_regelverk][R110 Regelverk]]
