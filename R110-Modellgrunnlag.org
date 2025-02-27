@@ -4,9 +4,9 @@
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki][Informasjonsmodeller, maler og vedlegg til R110 Modellgrunnlag]] 
 
 *** Revisjon av håndbok R110
-- Planen er å revidere håndboken årlig. 
+- Håndboken revideres årlig. 
 - Første revisjon ble publisert i november 2024. 
-- Endringsforslag og innspill til håndboken kan
+- Endringsforslag og innspill til håndboken kan:
   - Settes inn i [[https://docs.google.com/document/d/1omWr1T99GFjfMf-tVkLO_jpKO77duiOYCK5KwwG8cZk/edit?tab=t.0#heading=h.5zfh8v651g0b][dette dokumentet]]
   - Sendes: r110@vegvesen.no
 
