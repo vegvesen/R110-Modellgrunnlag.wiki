@@ -1,5 +1,5 @@
 ** Begrepsforklaring
-- [[https://htmlpreview.github.io/?https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/r110_definisjoner/2025.03.12_r110-definisjoner.html][R110 Begreper og forkortelser]] 
+- [[https://htmlpreview.github.io/?https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/r110_definisjoner/r110-definisjoner.html][R110 Begreper og forkortelser]] 
 - Info: Definisjoner av begreper og forkortelser fra R110 på html-format.  
 
 ** Fagdomener 
