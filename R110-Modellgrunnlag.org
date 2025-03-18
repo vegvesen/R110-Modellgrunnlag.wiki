@@ -1,9 +1,10 @@
 *** Gjeldende versjon av R110
 - [[https://www.vegvesen.no/fag/publikasjoner/handboker/handboker-fullstendig-liste/][Håndboken er publisert på vegvesen.no]]
 - [[https://www.vegvesen.no/globalassets/fag/handboker/hb-r110.pdf][Direktelenke til R110 Modellgrunnlag]]
-- [[https://htmlpreview.github.io/?https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/r110_veileder/2025_r110_veileder.html][Veileder R110 (foreløpig versjon)]] 
 
 *** Veileder (arbeidsdokument)
+- [[https://htmlpreview.github.io/?https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/r110_veileder/2025_r110_veileder.html][Veileder R110 (foreløpig versjon)]] 
+
 - [[https://www.vegvesen.no/fag/publikasjoner/handboker/handboker-fullstendig-liste/][Håndboken er publisert på vegvesen.no]]
 
 *** Revisjon av håndbok R110
