@@ -88,15 +88,16 @@ Informasjonsmodellene kan benyttes til følgende formål:
 
 
 **** XSD-skjema
-- [[https://en.wikipedia.org/wiki/XML_Schema_(W3C)][XSD]] står for XML Schema Definition og er en maskintolkbar versjon av UML-modellene.
-- UML-diagrammene kan eksporteres til XSD-skjema.  
-- XSD-skjema har samme faglige innhold, objekttyper/egenskapskrav, som UML-modellene.
-- Informasjonen i XSD-skjemaet er på XML-format. 
+- [[https://en.wikipedia.org/wiki/XML_Schema_(W3C)][XSD]] står for XML Schema Definition.
+- Hele- eller deler av UML-diagrammene kan eksporteres til XSD-skjema.  
+- XSD-skjema kan brukes til å definere dataleveranser: Hvilke objekttyper og egenskapsdata som skal leveres til ulike formål. 
+- XSD-skjema kan også ha samme faglige innhold som UML-modellen, og kan da benyttes til å definere objekttyper/egenskapskrav i programvare. 
+- Informasjonen i XSD-skjemaet er på XML-format, og XSD-skjemaet kan brukes til å definere eller kontrollere dataleveranser på ulike versjoner av XML-formatet (f. eks GML, LandXML, CityGML osv). 
 - Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for oversikt over XSD-skjema som ble produsert i VU53-prosjektet.
 
 *** Praktisk bruk av informasjonsmodellene
 **** Etablere objektbiblioteker i programvare
-- XSD-skjema er et entydig krav til hvilken informasjon som skal leveres. 
+- XSD-skjema definerer hvilken informasjon som skal leveres. 
 - XSD-skjema er utarbeidet i henhold til internasjonale og nasjonale standarder, og kan brukes av programvareutviklere.
 - XSD-skjema for grunnlagsmodell Terreng inneholder f. eks definisjon av objekttyper og egenskaper Statens vegvesen ønsker levert for en terrengmodell.
 - For at det skal være enkelt for prosjekterende å levere data i henhold til kravet, må objekttyper og egenskapsdata være tilgjengelig i programvare som brukes til produksjon av grunnlagsmodell Terreng.
@@ -137,7 +138,7 @@ VU53 sitt informasjonsmodelleringsprosjekt bestod av 3 arbeidspakker:
 
 *** Åpne formater
 **** GML-format
-- Det teknologiske rammeverket definerer, blant andre formater, GML som åpent utvekslingsformat.  
+- Det teknologiske rammeverket definerer, blant andre formater, GML som åpent utvekslingsformat. GML er en XML-dialekt.  
 - I VU53-prosjektet ble det etablert noen modelltyper på GML-format:
  - Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for GML-filer som kan vises i Focus GML-viewer (se "Programvare" under) eller importeres til prosjekteringsprogramvare som har importfunksjonalitet.
  - Klikk [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/Maler-og-vedlegg-til-R110-Modellgrunnlag#informasjonsmodeller][her]] for GML-filer som kan vises i web-browser.
