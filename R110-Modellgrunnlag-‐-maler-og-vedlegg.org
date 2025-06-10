@@ -5,6 +5,21 @@
 ** Fagdomener 
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_fagdomener][R110 Fagdomener]]
 - Info: Oversikt over fagdomener med forslag til ansvarsfordeling for dokumentasjonstyper. På regneark-format (.ods). 
+
+Følgende fagdomener benyttes i R110: 
+- Arealplanlegging
+- Bru
+- Bygg
+- Elektro
+- Geodesi
+- Landskapsarkitektur
+- Miljøvitenskap
+- Risikostyring
+- Trafikkstyring
+- Tunnel
+- Vannhåndtering
+- Veg
+- Ledelse 
  
 ** Grunnlagsdata
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_grunnlagsdata][R110 Grunnlagsdata]]
