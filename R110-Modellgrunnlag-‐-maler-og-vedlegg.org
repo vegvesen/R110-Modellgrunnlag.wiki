@@ -128,7 +128,7 @@ Følgende fagdomener benyttes i R110:
 - Info: Oversikt over tegningsnavn og - bokstav på .txt format
 
 *** 
-- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/][Beregnede-linjer]]
+- [[https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/r110_maler-for-prosjektering/beregnede-linjer/beregnede-linjer.txt][Beregnede-linjer]]
 - Info: Linjenummer og -navn som benyttes ved prosjektering av beregnede linjer for veg, f. eks senterlinje (alignment) 
 
 | Objektnavn     | Linjenummer | Vegtype                  |
