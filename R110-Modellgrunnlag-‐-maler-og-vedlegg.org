@@ -20,10 +20,24 @@ Følgende fagdomener benyttes i R110:
 - Vannhåndtering
 - Veg
 - Ledelse 
- 
+
+** Regelverk
+- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_regelverk][R110 Regelverk]]
+- Info: Oversikt over relevant regelverk på regneark-format. NB: Utdatert innhold og lenker, skal oppdateres. 
+
 ** Grunnlagsdata
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_grunnlagsdata][R110 Grunnlagsdata]]
 - Info: Liste over grunnlagsdatasett som kan benyttes ved prosjektering av grunnlagsmodeller. På regneark-format (.ods).
+
+** Prosjektinformasjon 
+- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_prosjektinformasjon][Prosjektinformasjon]]
+- Info: Brukes til å holde oversikt over dokumentasjon som inngår i en prosjektfase. På regneark-format (.ods).
+
+** Mal for prosjektbestilling
+- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_bestilling-dokumentasjon][R110 mal for prosjektbestilling]]
+- [[https://htmlpreview.github.io/?https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/r110_bestilling-dokumentasjon/r110_mal-for-bestilling-av-dokumentasjon.docx.htm][R110 mal for prosjektbestilling html]]
+- Info: Generelle krav til dokumentasjon og tabeller med oversikt over dokumentasjonstyper som kan bestilles. 
+  Kan settes inn i konkurransegrunnlag som ikke er oppdatert iht. R110 Modellgrunnlag eller brukes ved bestilling av prosjekteringsoppdrag internt i vegvesenet.
 
 ** Informasjonsmodeller
 - Klikk lenker i lista under for data.
@@ -110,24 +124,25 @@ Følgende fagdomener benyttes i R110:
 |---------------------------+-----+-----+-----|
 
 
-** Maler for prosjektering
-*** 
+** Maler for lagstruktur
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_maler-for-prosjektering/lagstruktur][Maler for lagstruktur]]
 - Info: Maler for et utvalg grunnlags- og fagmodeller på dxf og dwf format. 
 
-*** 
-- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_maler-for-prosjektering/pennoppsett][Pennoppsett]]
-- Info: Pennoppsett til bruk ved plotting til PDF 
+** Objektkodeliste 
+- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_objektkodeliste][Objektkodeliste]]
+- Info: Objekttyper som kan inngå i grunnlags- og fagmodeller. Foreløpig kun utarbeidet for modelltyper hvor det finnes UML-modell. På regneark-format (.ods).
 
-*** 
-- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_maler-for-prosjektering/tittelfelt][Tittelfelt]]
-- Info: Tittelfelt på dxf og dwt format.  
-
-*** 
+** Tegningseksempler
+- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_maler-for-prosjektering/Tegningseksempler][Tegningseksempler]]
+- Info: Tegningseksempler, pdf-format
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_maler-for-prosjektering/tegningsbokstaver][Tegningsnavn- og bokstav]]
 - Info: Oversikt over tegningsnavn og - bokstav på .txt format
 
-*** 
+** Tittelfelt
+- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_maler-for-prosjektering/tittelfelt][Tittelfelt]]
+- Info: Tittelfelt på dxf og dwt format.  
+
+** Navngiving av beregnede linjer
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/r110_maler-for-prosjektering/beregnede-linjer/beregnede-linjer.txt][Beregnede-linjer]]
 - Info: Linjenummer og -navn som benyttes ved prosjektering av beregnede linjer for veg, f. eks senterlinje (alignment) 
 
@@ -141,21 +156,10 @@ Følgende fagdomener benyttes i R110:
 | beregnet-linje | 80000-89900 | Sideanlegg               |
 | beregnet-linje | 90000-99900 | Annet                    |
 
+** Pennoppsett
+- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_maler-for-prosjektering/pennoppsett][Pennoppsett]]
+- Info: Pennoppsett til bruk ved plotting til PDF 
 
-** Objektkodeliste 
-- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_objektkodeliste][Objektkodeliste]]
-- Info: Objekttyper som kan inngå i grunnlags- og fagmodeller. Foreløpig kun utarbeidet for modelltyper hvor det finnes UML-modell. På regneark-format (.ods).
 
-** Prosjektinformasjon 
-- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_prosjektinformasjon][Prosjektinformasjon]]
-- Info: Brukes til å holde oversikt over dokumentasjon som inngår i en prosjektfase. På regneark-format (.ods).
 
-** Regelverk
-- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_regelverk][R110 Regelverk]]
-- Info: Oversikt over relevant regelverk på regneark-format. NB: Utdatert innhold og lenker, skal oppdateres. 
 
-** Mal for prosjektbestilling
-- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_bestilling-dokumentasjon][R110 mal for prosjektbestilling]]
-- [[https://htmlpreview.github.io/?https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/r110_bestilling-dokumentasjon/r110_mal-for-bestilling-av-dokumentasjon.docx.htm][R110 mal for prosjektbestilling html]]
-- Info: Generelle krav til dokumentasjon og tabeller med oversikt over dokumentasjonstyper som kan bestilles. 
-  Kan settes inn i konkurransegrunnlag som ikke er oppdatert iht. R110 Modellgrunnlag eller brukes ved bestilling av prosjekteringsoppdrag internt i vegvesenet.
