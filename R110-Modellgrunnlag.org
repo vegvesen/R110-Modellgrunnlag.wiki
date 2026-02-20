@@ -1,7 +1,6 @@
 *** Gjeldende versjon av R110
 - [[https://www.vegvesen.no/fag/publikasjoner/handboker/handboker-fullstendig-liste/][Håndboken er publisert på vegvesen.no]]
-- [[https://www.vegvesen.no/globalassets/fag/handboker/hb-r110.pdf][Direktelenke til R110 Modellgrunnlag]]
-- [[https://www.vegvesen.no/fag/publikasjoner/handboker/handboker-fullstendig-liste/][Håndboken er publisert på vegvesen.no]]
+- [[https://www.vegvesen.no/globalassets/fag/handboker/2025.12.01_r110-modellgrunnlag_rev-002.pdf?v=490199][Direktelenke til R110 Modellgrunnlag]]
 
 
 *** Veileder (arbeidsdokument)
