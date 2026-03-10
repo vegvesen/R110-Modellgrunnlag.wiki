@@ -130,7 +130,7 @@ Følgende fagdomener benyttes i R110:
 
 ** Maler for katalogstruktur
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/r110-katalogstruktur/r110-katalogstruktur.zip][Maler for katalogstruktur]]
-- Info: Maler for katalogstruktur iht. R110 Modellgrunnlag kapittel 1.1.1. To utgaver, en med fullt navn på dokumentasjonstyper, en med katalognavn forkortet iht. R110 Modellgrunnlag, kapittel 1.9.
+- Info: Maler for katalogstruktur iht. R110 Modellgrunnlag kapittel 1.1.1. To utgaver: En der katalognavn samsvarer med navn på dokumentasjonstypene, og en der navn på dokumentasjonstypene er forkortet iht. R110 Modellgrunnlag, kapittel 1.9.
 
 ** Objektkodeliste 
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_objektkodeliste][Objektkodeliste]]
