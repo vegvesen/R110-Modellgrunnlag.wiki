@@ -135,7 +135,7 @@ Følgende fagdomener benyttes i R110:
 
 ** Tegningseksempler
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_maler-for-prosjektering/Tegningseksempler][Tegningseksempler]]
-- Info: Tegningseksempler, pdf-format
+- Info: KOMMER, IKKE PUBLISERT: Tegningseksempler, pdf-format
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_maler-for-prosjektering/tegningsbokstaver][Tegningsnavn- og bokstav]]
 - Info: Oversikt over tegningsnavn og - bokstav på .txt format
 
