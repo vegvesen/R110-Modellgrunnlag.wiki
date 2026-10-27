@@ -10,9 +10,25 @@
 *** Revisjon av håndbok R110
 - Håndboken revideres årlig. 
 - Første revisjon ble publisert i november 2024. 
+
 - Endringsforslag og innspill til håndboken kan:
-  - Settes inn i [[https://docs.google.com/document/d/1omWr1T99GFjfMf-tVkLO_jpKO77duiOYCK5KwwG8cZk/edit?tab=t.0#heading=h.5zfh8v651g0b][dette dokumentet]]
   - Sendes: r110@vegvesen.no
+  - Settes inn i [[https://docs.google.com/document/d/1omWr1T99GFjfMf-tVkLO_jpKO77duiOYCK5KwwG8cZk/edit?tab=t.0#heading=h.5zfh8v651g0b][dette dokumentet]]
+
+*** Slik melder du endringsforslag: 
+1 Velg om du skal foreslå en 
+- endring
+- har funnet en skrivefeil
+- ønsker et nytt vedlegg, mal, eller annet som ikke gjelder teksten i håndboken direkte 
+
+2 Hvis forslaget gjelder et eksisterende kapittel: Skriv “Kapittel: Kapittelnummer” først.
+- Eksempel: 
+  - Kapittel: 2.17
+  - Eksisterende tekst: Dette er ikke et eksempel
+  - Ny tekst: Dette er et eksempel
+3 Skriv eksisterende tekst som skal fjernes og ny tekst som skal erstatte den.
+4 Hvis forslaget gjelder nytt tema, foreslå gjerne hvilket kapittel det skal inn i.
+5 Hvis forslaget gjelder større endringer av metodikk, konsepter el, kan du gjerne booke et møte for gjennomgang: r110@vegvesen.no.
 
 *** Håndbok R110 erstatter
 - [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071942][V770 Modellgrunnlag]]
