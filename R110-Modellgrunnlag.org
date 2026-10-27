@@ -16,20 +16,21 @@
   - Settes inn i [[https://docs.google.com/document/d/1omWr1T99GFjfMf-tVkLO_jpKO77duiOYCK5KwwG8cZk/edit?tab=t.0#heading=h.5zfh8v651g0b][dette dokumentet]]
 
 *** Slik melder du endringsforslag: 
-1 Velg om du skal foreslå en 
-- endring
-- har funnet en skrivefeil
-- ønsker et nytt vedlegg, mal, eller annet som ikke gjelder teksten i håndboken direkte 
+1 Velg om du skal melde: 
+- endring av eksisterende tekst i R110
+- nytt tema i R110
+- nytt vedlegg, mal, eller annet som ikke gjelder teksten i håndboken direkte 
 
-2 Hvis forslaget gjelder et eksisterende kapittel: 
+2 Hvis forslaget gjelder endring i et eksisterende kapittel i R110: 
 - Skriv “Kapittel: Kapittelnummer” først.
 - Skriv eksisterende tekst som skal fjernes og ny tekst som skal erstatte den.
 - Eksempel: 
   - Kapittel: 2.17
-  - Eksisterende tekst: Dette er ikke et eksempel
-  - Ny tekst: Dette er et eksempel
+  - Dette er den eksisterende teksten.
+  - Dette er den nye teksten som skal erstatte den eksisterende teksten.
 
-4 Hvis forslaget gjelder nytt tema, foreslå gjerne hvilket kapittel det skal inn i.
+4 Hvis forslaget gjelder maler, vedlegg, skriv hvilket dokument det gjelder. 
+  Benytt samme fremgangsmåte som i pkt. 2 for å foreslå endringer.
 
 5 Hvis forslaget gjelder større endringer av metodikk, konsepter el, kan du gjerne booke et møte for gjennomgang: r110@vegvesen.no.
 
