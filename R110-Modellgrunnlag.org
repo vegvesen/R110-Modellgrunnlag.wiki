@@ -21,13 +21,16 @@
 - har funnet en skrivefeil
 - ønsker et nytt vedlegg, mal, eller annet som ikke gjelder teksten i håndboken direkte 
 
-2 Hvis forslaget gjelder et eksisterende kapittel: Skriv “Kapittel: Kapittelnummer” først.
+2 Hvis forslaget gjelder et eksisterende kapittel: 
+- Skriv “Kapittel: Kapittelnummer” først.
+- Skriv eksisterende tekst som skal fjernes og ny tekst som skal erstatte den.
 - Eksempel: 
   - Kapittel: 2.17
   - Eksisterende tekst: Dette er ikke et eksempel
   - Ny tekst: Dette er et eksempel
-3 Skriv eksisterende tekst som skal fjernes og ny tekst som skal erstatte den.
+
 4 Hvis forslaget gjelder nytt tema, foreslå gjerne hvilket kapittel det skal inn i.
+
 5 Hvis forslaget gjelder større endringer av metodikk, konsepter el, kan du gjerne booke et møte for gjennomgang: r110@vegvesen.no.
 
 *** Håndbok R110 erstatter
