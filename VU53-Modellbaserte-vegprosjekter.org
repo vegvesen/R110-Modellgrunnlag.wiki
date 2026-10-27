@@ -1,7 +1,7 @@
 * Informasjon om prosjektet
 ** Formål
 - Prosjektet videreutviklet modellbasert arbeidsmetode definert i håndbok [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071942][V770 Modellgrunnlag.]]
-- Se [[https://sites.google.com/view/modellbaserte-vegprosjekter/om-prosjektet][VU53-prosjektets infoside]] for mer informasjon om bakgrunn og formål.
+- Se [[https://sites.google.com/view/modellbaserte-vegprosjekter/om-prosjektet][VU53-prosjektets infoside]] for mer informasjon om bakgrunn for, og formål med prosjektet.
 - Se [[https://drive.google.com/file/d/1G8l3Yn_Z3Wvp_r82KKwTpY1wWKl8UOqQ/view?usp=sharing][presentasjon]] for mer informasjon om metodikk.
 
 
