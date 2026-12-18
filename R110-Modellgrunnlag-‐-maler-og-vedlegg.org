@@ -130,9 +130,9 @@ Følgende fagdomener benyttes i R110:
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/r110-katalogstruktur/r110-katalogstruktur.zip][Maler for katalogstruktur]]
 - Info: Maler for katalogstruktur iht. R110 Modellgrunnlag kapittel 1.1.1. To utgaver: En der katalognavn samsvarer med navn på dokumentasjonstypene, og en der navn på dokumentasjonstypene er forkortet iht. R110 Modellgrunnlag, kapittel 1.9.
 
-** Objektkodeliste 
-- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_objektkodeliste][Objektkodeliste]]
-- Info: Objekttyper som kan inngå i grunnlags- og fagmodeller. Foreløpig kun utarbeidet for modelltyper hvor det finnes UML-modell. På regneark-format (.ods).
+** Komponentliste 
+- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_komponentliste][Komponentliste]]
+- Info: Komponenter som kan inngå i grunnlags- og fagmodeller. Foreløpig kun utarbeidet for modelltyper hvor det finnes UML-modell. På regneark-format (.ods).
 
 ** Tegningseksempler
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_maler-for-prosjektering/Tegningseksempler][Tegningseksempler]]
