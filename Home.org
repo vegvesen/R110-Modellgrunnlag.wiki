@@ -1,5 +1,5 @@
 * Om Github og R110 Prosjektdokumentasjon
-[[https://no.wikipedia.org/wiki/Git][Git]] brukes til versjonskontroll av datafiler med maler og vedlegg tilhørende R110 Modellgrunnlag.  
+[[https://no.wikipedia.org/wiki/Git][Git]] brukes til versjonskontroll av datafiler med maler og vedlegg tilhørende R110.  
 
 [[https://no.wikipedia.org/wiki/GitHub][Github]] brukes til distribusjon av datafilene på internett.
 
