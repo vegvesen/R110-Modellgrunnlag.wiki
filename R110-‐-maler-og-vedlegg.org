@@ -1,15 +1,15 @@
 ** Veiledning
 - Klikk lenkene under hver overskrift for å navigere til katalog hvor filer kan lastes ned. 
-- Noen filer åpnes direkte. 
-- Se informasjon her om hvordan du laster ned filer. 
+- Se informasjon [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki][her]] om hvordan du laster ned filer. 
+- NB: Noen filer åpnes direkte, for eksempel begrepsforklaringen. 
 
 ** Begrepsforklaring
-- [[https://htmlpreview.github.io/?https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/r110_terminologi/r110-definisjoner.html][R110 Begreper og forkortelser]] 
-- Info: Definisjoner av begreper og forkortelser fra R110 på html-format.  
+- [[https://htmlpreview.github.io/?https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/r110_terminologi/r110-definisjoner.html][R110 Begrepsforklaring]] 
+- Info: Definisjoner av begreper og forkortelser brukt i R110 på html-format.  
 
 ** Fagdomener 
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_fagdomener][R110 Fagdomener]]
-- Info: Oversikt over fagdomener med forslag til ansvarsfordeling for dokumentasjonstyper. På regneark-format (.ods). 
+- Info: Oversikt over fagdomener med forslag til hvilke dokumentasjonstyper de kan ha ansvar for. På regneark-format (.ods). 
 - Følgende fagdomener benyttes i R110: 
  - Arealplanlegging
  - Bru
@@ -39,12 +39,12 @@
 
 ** Veileder for bestilling av dokumentasjon
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_bestilling-dokumentasjon][R110 veileder for prosjektbestilling]]
-- Tekster som kan settes inn i maler for konkurransegrunnlag og prosjektbestilling som ikke er oppdatert iht. R110.
+- Tekster som kan settes inn i maler for konkurransegrunnlag og prosjektbestilling som ikke er oppdaterte i henhold til R110.
 
 ** Informasjonsmodeller
 - Klikk lenker i lista under for data.
 - UML-modellene er også tilgjengelige i [[https://sosi.geonorge.no/veiledere/installasjonsveileder/index.html][SOSI Modellregister]].
-- Info: [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/VU53-Modellbaserte-vegprosjekter#informasjonsmodellering][Klikk her for mer info om informasjonsmodellene]]
+- [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/VU53-Modellbaserte-vegprosjekter#informasjonsmodellering][Klikk her for mer info om informasjonsmodellene]]
 
 ** 
 
@@ -121,10 +121,9 @@
 | Grunnlagsdata             |     |     | [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_informasjonsmodeller/fellesmoduler/grunnlagsdata][xsd]] |
 |---------------------------+-----+-----+-----|
 
-
 ** Maler for lagstruktur
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_maler-for-prosjektering/lagstruktur][Maler for lagstruktur]]
-- Info: Maler for et utvalg grunnlags- og fagmodeller på dxf format. Samme som i tabellene over. 
+- Info: Maler for lagstrukturer som kan brukes ved prosjektering. Samme som i tabellene over, dxf-format.
 
 ** Maler for katalogstruktur
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/r110-katalogstruktur/r110-katalogstruktur.zip][Maler for katalogstruktur]]
@@ -133,7 +132,7 @@
 ** Komponentliste 
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_komponentliste][Komponentliste]]
 - Info: Komponenter som kan inngå i grunnlags- og fagmodeller. 
-- Foreløpig kun utarbeidet for modelltyper hvor det finnes UML-modell. På regneark-format (.ods).
+- Utarbeidet for modelltyper hvor det finnes UML-modell. På regneark-format (.ods).
 
 ** Tegningseksempler
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_maler-for-prosjektering/Tegningseksempler][Tegningseksempler]]
@@ -160,7 +159,3 @@
 ** Pennoppsett
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_maler-for-prosjektering/pennoppsett][Pennoppsett]]
 - Info: Pennoppsett til bruk ved plotting til PDF 
-
-
-
-
