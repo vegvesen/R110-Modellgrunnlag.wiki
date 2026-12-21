@@ -129,6 +129,10 @@
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/r110-katalogstruktur/r110-katalogstruktur.zip][Maler for katalogstruktur]]
 - Info: Maler for katalogstruktur, se R110 kapittel 1.12.2.
 
+** Maler for metadata
+- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_maler-for-metadata][Maler for metadata]]
+- Info: Maler for levering av metadata på xml-format, samt oversikt over kategorier av metadata på regnearkformat (.ods). 
+
 ** Komponentliste 
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_komponentliste][Komponentliste]]
 - Info: Komponenter som kan inngå i grunnlags- og fagmodeller. 
