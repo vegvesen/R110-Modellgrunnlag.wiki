@@ -33,10 +33,9 @@ Følgende fagdomener benyttes i R110:
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_prosjektinformasjon][Prosjektinformasjon]]
 - Info: Brukes til å holde oversikt over dokumentasjon som inngår i en prosjektfase. På regneark-format (.ods).
 
-** Mal for prosjektbestilling
+** Veileder for bestilling av dokumentasjon
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_bestilling-dokumentasjon][R110 mal for prosjektbestilling]]
-- Info: Generelle krav til dokumentasjon og tabeller med oversikt over dokumentasjonstyper som kan bestilles. 
-  Kan settes inn i konkurransegrunnlag som ikke er oppdatert iht. R110 Modellgrunnlag eller brukes ved bestilling av prosjekteringsoppdrag internt i vegvesenet.
+- Tekster som kan settes inn i maler for konkurransegrunnlag og prosjektbestilling som ikke er oppdatert iht. R110.
 
 ** Informasjonsmodeller
 - Klikk lenker i lista under for data.
@@ -136,9 +135,7 @@ Følgende fagdomener benyttes i R110:
 
 ** Tegningseksempler
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_maler-for-prosjektering/Tegningseksempler][Tegningseksempler]]
-- Info: KOMMER, IKKE PUBLISERT: Tegningseksempler, pdf-format
-- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_maler-for-prosjektering/tegningsbokstaver][Tegningsnavn- og bokstav]]
-- Info: Oversikt over tegningsnavn og - bokstav på .txt format
+- Tegningseksempler fra R700, pdf-format
 
 ** Tittelfelt
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_maler-for-prosjektering/tittelfelt][Tittelfelt]]
