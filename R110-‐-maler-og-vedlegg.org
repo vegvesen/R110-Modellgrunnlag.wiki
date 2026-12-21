@@ -1,4 +1,4 @@
-** Veiledning
+** Veiledning om nedlasting
 - Klikk lenkene under hver overskrift for å navigere til katalog hvor filer kan lastes ned. 
 - Se informasjon [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki][her]] om hvordan du laster ned filer. 
 - NB: Noen filer åpnes direkte, for eksempel begrepsforklaringen. 
