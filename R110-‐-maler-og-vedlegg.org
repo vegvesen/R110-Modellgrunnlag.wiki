@@ -9,16 +9,16 @@
  - Arealplanlegging
  - Bru
  - Bygg
-- Elektro
-- Geodesi
-- Landskapsarkitektur
-- Miljøvitenskap
-- Risikostyring
-- Trafikkstyring
-- Tunnel
-- Vannhåndtering
-- Veg
-- Ledelse 
+ - Elektro
+ - Geodesi
+ - Landskapsarkitektur
+ - Miljøvitenskap
+ - Risikostyring
+ - Trafikkstyring
+ - Tunnel
+ - Vannhåndtering
+ - Veg
+ - Ledelse 
 
 ** Regelverk
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_regelverk][R110 Regelverk]]
