@@ -34,7 +34,7 @@ Følgende fagdomener benyttes i R110:
 - Info: Brukes til å holde oversikt over dokumentasjon som inngår i en prosjektfase. På regneark-format (.ods).
 
 ** Veileder for bestilling av dokumentasjon
-- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_bestilling-dokumentasjon][R110 mal for prosjektbestilling]]
+- [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_bestilling-dokumentasjon][R110 veileder for prosjektbestilling]]
 - Tekster som kan settes inn i maler for konkurransegrunnlag og prosjektbestilling som ikke er oppdatert iht. R110.
 
 ** Informasjonsmodeller
