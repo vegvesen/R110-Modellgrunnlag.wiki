@@ -14,53 +14,13 @@ Maler og vedlegg til V770 finner du [[https://github.com/vegvesen/R110-Modellgru
 
 * Krav til tegninger?
 Krav til tegninger beskrives i R110 kapittel 5.
-En tegning er en pdf-fil med begrenset gjenbruksverdi.  
-- Det skal ikke bestilles tilbudstegninger.
-- Byggetegninger kan entreprenøren evt. selv produsere basert på modelldata, de skal ikke utarbeides/leveres av Statens vegvesen.
-- Tegninger til planmyndighet bestilles i konkurransegrunnlaget til vegprosjektet og leveres i henhold til planmyndighets krav. 
-- Tegninger til drift og vedlikehold bestilles i konkurransegrunnlaget til vegprosjekter og leveres i henhold til D&V sine krav.
-
-Ut over det kan prosjektene vurdere hvilke tegninger som kan være nyttige, f. eks standardtegninger som viser normalprofil eller oversiktstegning som viser prosjektet i plan. Tegninger som skal brukes i prosjektgjennomføring, produseres i henhold til prosjektets krav. 
-
-Unngå parallell prosjektering av modeller og  tegningshefte iht. R700 Tegningsgrunnlag, det er ikke kostnadseffektivt.
-Tegninger kan produseres som  skjermskudd eller utskrift fra en modell, så lenge informasjonsbehovet ivaretas.
 
 * Tegningsbokstaver i filnavn for modeller?
-Tegningsbokstaver skal ikke brukes i filnavnet til modeller, se kapittel 1.12. 
+Tegningsbokstav skal ikke brukes i filnavnet til modeller eller andre dokumentasjonstyper enn tegninger, se kapittel 1.12. 
 
 * Dataformater?
 Krav til dataformat beskrives i R110 kapittel 1.13.
-Alle datafiler skal leveres på (minst) to formater: 
-- programvarens originalformat 
-- åpent format med eller uten standardisert innhold
 
-** Programvarens originalformat
-Det formatet en programvare normalt leverer data på kalles programvarens originalformat, f. eks .docx for Word eller .dwg for Autocad. 
-Statens vegvesen kan ikke spesifisere hvilket originalformat data skal leveres på i konkurransegrunnlag. 
-Det dikterer hvilken programvare tilbyder må bruke og vil være i strid med konkurranselovgivningen. 
-
-Ved kontraktsinngåelse kan Statens vegvesen og tilbyder bli enige om hvilken programvare som skal benyttes og hvilke originalformater data skal leveres på. Originalformat skal alltid leveres som sluttdokumentasjon for alle dokumentasjonstyper som inngår i prosjektet. I tillegg anbefales det å bestille situasjonsmodell, tverrfaglig modell og samordningsmodell på innsynsformater som kan åpnes i gratis innsynsverktøy. 
-
-** Åpent format
-Statens vegvesen har anledning til å stille krav om datalevereanser på åpne formater i konkurransegrunnlag. 
-At et format er åpent betyr at spesifikasjonene for å lese/skrive til formatet er fritt tilgjengelig for alle.
-
-Åpne formater blir brukt til utveksling av informasjon mellom ulik programvare og til arkivering/forvaltning. 
-Det varierer hvor mye informasjon fra originalformater som kan lagres på åpne formater, derfor skal alle dokumentasjonstyper også bestilles/leveres på originalformat.
-
-For at dokumentasjon skal kunne leveres på åpne formater i henhold til SVV sitt regelverk, må det utarbeides kravspesifikasjoner til innholdet i de åpne formatene. Det innebærer blant annet å definere objektnavn, egenskapsdata mm på en standardisert måte.
-
-I VU53-prosjektet ble det utarbeidet [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/VU53-Modellbaserte-vegprosjekter#informasjonsmodeller][informasjonsmodeller]] for noen dokumentasjonstyper i modelleringsspråket UML.
-En typisk minimumsleveranse på åpent format er objektnavn og geometribeskrivelse.  
-
-*** Krav til åpent format?
-Krav til åpent format spesifiseres i prosjektets konkurransegrunnlag og kontrakt. 
-Hvilket format som skal bestilles avhenger av: 
-- Dokumentasjonstype.
-- Om det finnes krav til leveranseformat i Statens vegvesens håndbøker eller andre steder.
-- Om det er utarbeidet spesifikasjoner for innholdet.
-- Bruksformål.
-- Eksportfunksjonalitet i programvare som benyttes.
 
 
 
