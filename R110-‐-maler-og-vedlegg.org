@@ -121,7 +121,7 @@ Følgende fagdomener benyttes i R110:
 ** Maler for lagstruktur
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/tree/main/r110_maler-for-prosjektering/lagstruktur][Maler for lagstruktur]]
 - [[r110_maler-for-prosjektering/lagstruktur/lagstruktur_samtlige-filer.zip][Zip-fil med samtlige lagstrukturer]] 
-- Info: Maler for et utvalg grunnlags- og fagmodeller på dxf og dwf format. Samme som i tabellene over. 
+- Info: Maler for et utvalg grunnlags- og fagmodeller på dxf format. Samme som i tabellene over. 
 
 ** Maler for katalogstruktur
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/r110-katalogstruktur/r110-katalogstruktur.zip][Maler for katalogstruktur]]
