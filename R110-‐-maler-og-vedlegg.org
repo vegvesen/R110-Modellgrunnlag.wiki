@@ -41,7 +41,6 @@ Følgende fagdomener benyttes i R110:
 - Klikk lenker i lista under for data.
 - UML-modellene er også tilgjengelige i [[https://sosi.geonorge.no/veiledere/installasjonsveileder/index.html][SOSI Modellregister]].
 - Info: [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/VU53-Modellbaserte-vegprosjekter#informasjonsmodellering][Klikk her for mer info om informasjonsmodellene]]
-- Passord for tilgang til Miro-skisser: VU532023
 
 ** 
 
