@@ -1,27 +1,22 @@
-* Når skal R110 benyttes?
+** Når skal R110 benyttes?
 R110 skal benyttes i Statens vegvesens prosjekter.
 - Retningslinjen har krav formulert med verbet "skal".
 - Verbene "kan" og "bør" beskriver anbefalt praksis.
 
-* Skal V770 og R700 benyttes?
+** Skal V770 og R700 benyttes?
 V770 og R700 har status "utgått", men er tilgjengelige og kan benyttes i pågående prosjekter der det er kontraktsfestet. 
 - I tilfeller der det ikke medfører mye endringsarbeid, bør det vurderes å benytte R110.
 - For prosjekter som har pågått en stund og har prosjektert dokumentasjon, kan det være hensiktsmessig å fortsette med V770 og R700. 
 - Det er Statens vegvesen ved prosjektleder som avgjør om pågående prosjekter skal ta i bruk R110 Modellgrunnlag istedenfor V770 og R700.
   
-* Maler og vedlegg til V770?
+** Maler og vedlegg til V770?
 Maler og vedlegg til V770 finner du [[https://github.com/vegvesen/R110-Modellgrunnlag/wiki/V770-Modellgrunnlag-%E2%80%90-maler-og-vedlegg][her]].
 
-* Krav til tegninger?
+** Krav til tegninger?
 Krav til tegninger beskrives i R110 kapittel 5.
 
-* Tegningsbokstaver i filnavn for modeller?
+** Tegningsbokstaver i filnavn for modeller?
 Tegningsbokstav skal ikke brukes i filnavnet til modeller eller andre dokumentasjonstyper enn tegninger, se kapittel 1.12. 
 
-* Dataformater?
+** Dataformater?
 Krav til dataformat beskrives i R110 kapittel 1.13.
-
-
-
-
-
