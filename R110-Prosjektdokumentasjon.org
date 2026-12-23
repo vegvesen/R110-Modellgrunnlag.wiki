@@ -1,6 +1,5 @@
 *** Gjeldende versjon av R110
-R110 Prosjektdokumentasjon gjelder fra 24.12.2024
-Revisjonsnummer: 003
+R110 Prosjektdokumentasjon med revisjonsnummer 003 gjelder fra 24.12.2024
 
 - [[https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/r110_versjoner/2026.12.22_r110-prosjektdokumentasjon_rev003.pdf][R110 Prosjektdokumentasjon kan lastes ned fra Github]]
 - [[https://www.vegvesen.no/fag/publikasjoner/handboker/handboker-fullstendig-liste/][Håndboken er publisert på vegvesen.no]]
