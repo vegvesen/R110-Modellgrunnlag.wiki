@@ -2,7 +2,7 @@
 R110 Prosjektdokumentasjon gjelder fra 24.12.2024
 Revisjonsnummer: 003
 
-- [[
+- [[https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/r110_versjoner/2026.12.22_r110-prosjektdokumentasjon_rev003.pdf][R110 Prosjektdokumentasjon kan lastes ned fra Github]]
 - [[https://www.vegvesen.no/fag/publikasjoner/handboker/handboker-fullstendig-liste/][Håndboken er publisert på vegvesen.no]]
 - [[https://www.vegvesen.no/globalassets/fag/handboker/2025.12.01_r110-modellgrunnlag_rev-002.pdf?v=490199][Direktelenke til R110 Modellgrunnlag]]
 
@@ -41,3 +41,6 @@ Revisjonsnummer: 003
 *** Håndbok R110 erstatter
 - [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071942][V770 Modellgrunnlag]]
 - [[https://vegvesen.brage.unit.no/vegvesen-xmlui/handle/11250/3071946][R700 Tegningsgrunnlag]]
+
+*** Tidligere versjoner av håndboken
+- [[https://github.com/vegvesen/R110-Modellgrunnlag/blob/main/r110_versjoner/][Tidligere versjoner kan lastes ned fra Github]]
